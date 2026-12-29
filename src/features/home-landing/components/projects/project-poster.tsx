@@ -104,7 +104,7 @@ export function ProjectPoster({ project, layout }: ProjectPosterProps) {
       {isSlide && (
         <span
           aria-hidden="true"
-          className="absolute bottom-[6.6%] left-[6.2%] text-[clamp(0.75rem,3.9cqw,1rem)] font-semibold tracking-[-0.01em] text-ink max-lg:hidden"
+          className="absolute bottom-[6.6%] left-[6.2%] text-[clamp(0.875rem,3.9cqw,1rem)] font-semibold tracking-[-0.01em] text-ink max-lg:hidden"
         >
           {domain}
         </span>

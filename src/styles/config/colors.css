@@ -32,6 +32,10 @@
   --color-line: #626365;
   --color-silver: #bdbec0;
 
+  /* The navigation bars in dark: butter mixed into the dark, so they stand out from the page */
+  --color-bar-dark: #4b4124;
+  --color-bar-dark-line: #a8955c;
+
   /* MH monogram */
   --color-brand-navy: #15263d;
   --color-brand-blue: #4f7fb8;

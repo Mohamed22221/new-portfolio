@@ -4,7 +4,6 @@ import { FloatingBar } from "@/components/layout/navigation/floating-bar";
 import { NavActiveMarker } from "@/components/layout/navigation/nav-active-marker";
 import { SocialLinks } from "@/components/layout/navigation/social-links";
 import { ThemeToggle } from "@/components/layout/navigation/theme-toggle";
-import { Container } from "@/components/providers/container";
 import { SectionLink } from "@/components/ui/section-link";
 import type { NavItem } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
@@ -12,26 +11,30 @@ import { MonogramIcon } from "@/constants/icons/global";
 
 export function TopBar({ items }: { items: readonly NavItem[] }) {
   return (
-    <header className="pointer-events-none fixed inset-x-0 top-2.5 z-50 lg:top-4">
-      <Container size="narrow">
-        <FloatingBar className="h-15 justify-between pr-2.5 pl-3 text-foreground min-[26rem]:pl-3.5 lg:grid lg:h-19.5 lg:grid-cols-[1fr_auto_1fr] lg:pr-6 lg:pl-6">
+    <header className="pointer-events-none fixed inset-x-0 top-0 z-50 lg:top-4">
+      {/* Below lg it reaches both sides of the screen. From lg up it is as wide as the sections. */}
+      <div className="lg:mx-auto lg:max-w-[calc((var(--container-content)*var(--content-zoom)+2*var(--spacing-gutter-wide))/var(--zoom))] lg:zoom-bar lg:px-[calc(var(--spacing-gutter-wide)/var(--zoom))]">
+        <FloatingBar
+          edge="top"
+          className="h-15 justify-between px-4 text-foreground md:px-gutter-wide lg:grid lg:h-17 lg:grid-cols-[1fr_auto_1fr] lg:px-5"
+        >
           <SectionLink
             href="/#home"
             className="flex items-center gap-1 justify-self-start rounded-md outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring lg:gap-2.25"
           >
-            <MonogramIcon className="size-9.25 lg:size-11.75" />
-            <span className="font-heading text-[13px] font-bold tracking-[-0.01em] whitespace-nowrap max-[23.4rem]:sr-only min-[26rem]:text-[15px] lg:text-[21px] lg:tracking-[-0.02em]">
+            <MonogramIcon className="size-9.25 lg:size-10.5" />
+            <span className="font-heading text-[13px] font-bold tracking-[-0.01em] whitespace-nowrap max-[23.4rem]:sr-only min-[26rem]:text-[15px] lg:text-xl lg:tracking-[-0.02em]">
               {siteConfig.name}
             </span>
           </SectionLink>
 
           <nav aria-label="Main" className="ml-1 max-lg:hidden">
-            <ul className="flex items-center gap-1.5">
+            <ul className="flex items-center xl:gap-1">
               {items.map(({ label, href, sections }, index) => (
                 <li key={href}>
                   <SectionLink
                     href={href}
-                    className="group flex h-12 w-20 items-center justify-center rounded-md pt-0.5 text-[17px] font-semibold tracking-[-0.01em] outline-none focus-visible:outline-2 focus-visible:outline-ring xl:w-23"
+                    className="group flex h-12 w-18.5 items-center justify-center rounded-md pt-0.5 text-[17px] font-semibold tracking-[-0.01em] outline-none focus-visible:outline-2 focus-visible:outline-ring xl:w-22"
                   >
                     <span className="relative">
                       {label}
@@ -58,7 +61,7 @@ export function TopBar({ items }: { items: readonly NavItem[] }) {
             <ThemeToggle />
           </div>
         </FloatingBar>
-      </Container>
+      </div>
     </header>
   );
 }

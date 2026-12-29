@@ -15,7 +15,8 @@
   --spacing-gutter: 24px;
   --spacing-gutter-wide: 32px;
 
-  /* Space above and below the content of every Section, then the value from lg up */
+  /* Space above and below the content of every Section, then the value from lg up: 80px in the
+     2400px view, and less on smaller screens */
   --spacing-section: 48px;
-  --spacing-section-wide: 80px;
+  --spacing-section-wide: clamp(56px, 3.33vw, 80px);
 }

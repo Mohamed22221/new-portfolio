@@ -26,7 +26,7 @@ export function BackendCard({ className }: { className?: string }) {
           >
             <span
               className={cn(
-                "relative grid size-5.5 shrink-0 place-items-center rounded-full border-[1.5px] border-ink text-[10px] font-semibold tablet:size-7 tablet:text-[13px]",
+                "relative grid size-5.5 shrink-0 place-items-center rounded-full border-[1.5px] border-ink text-[11.5px] font-semibold tablet:size-7 tablet:text-[13px] lg:text-sm",
                 isInUse ? "bg-[#b4f1d2]" : "bg-paper",
               )}
             >
@@ -43,7 +43,7 @@ export function BackendCard({ className }: { className?: string }) {
             </span>
             <span
               className={cn(
-                "ml-auto grid h-5.5 w-[clamp(4.125rem,21vw,6.1875rem)] place-items-center rounded-full font-sans text-[11px] font-semibold tracking-[-0.01em] tablet:h-8 tablet:w-36 tablet:text-sm lg:h-7 lg:w-[clamp(5.5rem,10vw,9rem)]",
+                "ml-auto grid h-5.5 w-[clamp(4.125rem,21vw,6.1875rem)] place-items-center rounded-full font-sans text-xs font-semibold tracking-[-0.01em] tablet:h-8 tablet:w-36 tablet:text-sm lg:h-7 lg:w-[clamp(5.5rem,10vw,9rem)]",
                 isInUse ? "bg-[#bff3dd]" : "bg-[#eeebe2]",
               )}
             >
@@ -54,7 +54,7 @@ export function BackendCard({ className }: { className?: string }) {
       </ol>
 
       <p className="mt-1.5 flex items-center gap-2.5 border-t border-[#c9c6bb] pt-3 font-heading text-[clamp(0.9375rem,4.6vw,1.125rem)] font-bold tracking-[-0.03em] tablet:mt-2 tablet:gap-5.5 tablet:pt-4.5 tablet:text-[clamp(1.25rem,1.95vw,1.75rem)] tablet:tracking-[-0.04em] lg:pt-3.5">
-        <span className="rounded-md bg-[#ffe27c] px-3 py-1.25 text-[11px] tracking-normal uppercase tablet:px-4.5 tablet:py-1.5 tablet:text-sm">
+        <span className="rounded-md bg-[#ffe27c] px-3 py-1.25 text-xs tracking-normal uppercase tablet:px-4.5 tablet:py-1.5 tablet:text-sm">
           Goal
         </span>
         {skillsIntro.goal}

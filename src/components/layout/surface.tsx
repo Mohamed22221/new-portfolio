@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils/cn";
 
-export type SurfaceVariant = "linen" | "linen-soft" | "midnight";
+export type SurfaceVariant = "linen" | "midnight";
 
 interface SurfaceProps {
   variant: SurfaceVariant;
@@ -13,12 +13,9 @@ interface SurfaceProps {
  * inside a section, such as the dark footer panel.
  *
  * - linen: white weave in light, charcoal weave in dark
- * - linen-soft: linen with a fainter weave in light (footer)
  * - midnight: the same dark weave in both themes
  */
 export function Surface({ variant, className }: SurfaceProps) {
-  const isSoft = variant === "linen-soft";
-
   return (
     <div
       aria-hidden="true"
@@ -33,19 +30,9 @@ export function Surface({ variant, className }: SurfaceProps) {
         <div className="absolute inset-0 bg-linen-weave bg-size-[573.44px] opacity-[0.095] brightness-[0.566] contrast-[2.861]" />
       ) : (
         <>
-          {!isSoft && <div className="absolute inset-0 bg-diffused-light dark:opacity-[0.014]" />}
-          <div
-            className={cn(
-              "absolute inset-0 bg-crumpled-paper bg-cover bg-center dark:opacity-[0.025]",
-              isSoft ? "opacity-[0.035]" : "opacity-[0.115]",
-            )}
-          />
-          <div
-            className={cn(
-              "absolute inset-0 bg-linen-weave bg-size-[573.44px] mix-blend-multiply dark:opacity-[0.087] dark:mix-blend-normal",
-              isSoft ? "opacity-[0.155]" : "opacity-[0.32]",
-            )}
-          />
+          <div className="absolute inset-0 bg-diffused-light dark:opacity-[0.014]" />
+          <div className="absolute inset-0 bg-crumpled-paper bg-cover bg-center opacity-[0.115] dark:opacity-[0.025]" />
+          <div className="absolute inset-0 bg-linen-weave bg-size-[573.44px] opacity-[0.32] mix-blend-multiply dark:opacity-[0.087] dark:mix-blend-normal" />
         </>
       )}
     </div>

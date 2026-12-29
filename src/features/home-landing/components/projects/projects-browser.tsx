@@ -30,7 +30,7 @@ export function ProjectsBrowser({ title }: { title: ReactNode }) {
         <div
           role="group"
           aria-label="Projects view"
-          className="relative isolate grid h-11.5 shrink-0 grid-cols-2 items-center rounded-full border-[1.4px] border-ink bg-paper px-1 text-xs font-semibold tracking-[-0.01em] text-body-ink lg:h-14 lg:text-base"
+          className="relative isolate grid h-11.5 shrink-0 grid-cols-2 items-center rounded-full border-[1.4px] border-ink bg-paper px-1 text-[13px] font-semibold tracking-[-0.01em] text-body-ink lg:h-14 lg:text-base"
         >
           <span
             aria-hidden="true"

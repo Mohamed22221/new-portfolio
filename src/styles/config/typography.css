@@ -35,6 +35,12 @@
   --text-hero-role--letter-spacing: -0.05em;
   --text-hero-role--font-weight: 700;
 
+  /* Section titles from lg up: 62px in the 2400px view, and less on smaller screens */
+  --text-title: clamp(2.75rem, 2.6vw, 3.875rem);
+  --text-title--line-height: 1.2;
+  --text-title--letter-spacing: -0.04em;
+  --text-title--font-weight: 700;
+
   --text-section: 43px;
   --text-section--line-height: normal;
   --text-section--letter-spacing: -0.04em;

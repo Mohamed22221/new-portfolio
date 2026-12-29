@@ -4,17 +4,21 @@ import type { ComponentProps } from "react";
 import { cn } from "@/lib/utils/cn";
 
 // The gutters sit outside the design width, so the content itself reaches the full 1440px or 1308px.
-const containerVariants = cva("mx-auto w-full px-gutter md:px-gutter-wide", {
-  variants: {
-    size: {
-      content: "max-w-[calc(var(--container-content)+2*var(--spacing-gutter-wide))]",
-      narrow: "max-w-[calc(var(--container-narrow)+2*var(--spacing-gutter-wide))]",
+// They stay the same on screen in a section scaled by zoom-content, so every edge lines up.
+const containerVariants = cva(
+  "mx-auto w-full px-(--gutter) [--gutter:calc(var(--spacing-gutter)/var(--zoom,1))] md:[--gutter:calc(var(--spacing-gutter-wide)/var(--zoom,1))]",
+  {
+    variants: {
+      size: {
+        content: "max-w-[calc(var(--container-content)+2*var(--gutter))]",
+        narrow: "max-w-[calc(var(--container-narrow)+2*var(--gutter))]",
+      },
+    },
+    defaultVariants: {
+      size: "content",
     },
   },
-  defaultVariants: {
-    size: "content",
-  },
-});
+);
 
 type ContainerProps = ComponentProps<"div"> & VariantProps<typeof containerVariants>;
 

@@ -18,7 +18,7 @@ export function ProjectSlide({ project, number }: ProjectSlideProps) {
     <article
       aria-labelledby={`project-${project.id}`}
       className={cn(
-        "relative isolate grid h-full grid-cols-1 content-start gap-3.5 rounded-[18px] border-[1.4px] border-border bg-card p-4 pb-5 text-card-foreground tablet:gap-6 tablet:p-6 tablet:pb-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,18.5rem)] lg:content-center lg:items-center lg:gap-8 lg:rounded-[26px] lg:py-7.5 lg:pr-7 lg:pl-9 xl:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] xl:gap-13.5 xl:pr-10 xl:pl-12 min-[88rem]:grid-cols-[minmax(0,1fr)_25.3125rem]",
+        "relative isolate grid h-full grid-cols-1 content-start gap-3.5 rounded-[18px] border-[1.4px] border-border bg-card p-4 pb-5 text-card-foreground tablet:gap-6 tablet:p-6 tablet:pb-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,18.5rem)] lg:content-center lg:items-center lg:gap-8 lg:rounded-[26px] lg:py-7.5 lg:pr-7 lg:pl-9 xl:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] xl:gap-13.5 xl:pr-10 xl:pl-12 min-[88rem]:grid-cols-[minmax(0,1fr)_clamp(20.5rem,16.875vw,25.3125rem)]",
         project.glowClassName,
       )}
     >
@@ -28,7 +28,7 @@ export function ProjectSlide({ project, number }: ProjectSlideProps) {
       />
 
       <div className="max-lg:order-2">
-        <p className="flex flex-wrap items-center gap-x-[clamp(0.25rem,2.3vw,0.625rem)] text-[clamp(0.625rem,2.8vw,0.6875rem)] font-semibold tracking-[-0.01em] whitespace-nowrap text-copy uppercase tablet:text-[15px] lg:gap-x-3.5">
+        <p className="flex flex-wrap items-center gap-x-[clamp(0.25rem,2.3vw,0.625rem)] text-[clamp(0.6875rem,3vw,0.75rem)] font-semibold tracking-[-0.01em] whitespace-nowrap text-copy uppercase tablet:text-[15px] lg:gap-x-3.5">
           <span>{number}</span>
           <span aria-hidden="true">/</span>
           <span>{company}</span>
@@ -37,11 +37,11 @@ export function ProjectSlide({ project, number }: ProjectSlideProps) {
         </p>
         <h3
           id={`project-${project.id}`}
-          className="mt-1.5 font-heading text-[clamp(1.5rem,7.6vw,1.9375rem)] leading-[1.3] font-bold tracking-[-0.04em] tablet:text-5xl lg:text-[clamp(2.5rem,4.25vw,3.8125rem)] lg:leading-[1.21]"
+          className="mt-1.5 font-heading text-[clamp(1.5rem,7.6vw,1.9375rem)] leading-[1.3] font-bold tracking-[-0.04em] tablet:text-5xl lg:text-[clamp(2.5rem,2.54vw,3.8125rem)] lg:leading-[1.21]"
         >
           {name}
         </h3>
-        <p className="mt-0.5 text-[15px] leading-[1.35] tracking-[-0.01em] text-copy tablet:mt-1.5 tablet:text-xl lg:text-[clamp(1.125rem,1.67vw,1.5rem)] lg:font-medium lg:tracking-[-0.04em] lg:text-card-foreground">
+        <p className="mt-0.5 text-[15px] leading-[1.35] tracking-[-0.01em] text-copy tablet:mt-1.5 tablet:text-xl lg:text-[clamp(1.125rem,1vw,1.5rem)] lg:font-medium lg:tracking-[-0.04em] lg:text-card-foreground">
           <span className="tablet:hidden">{shortDescription}</span>
           <span className="max-tablet:hidden">{description}</span>
         </p>
@@ -52,7 +52,7 @@ export function ProjectSlide({ project, number }: ProjectSlideProps) {
               key={title}
               className="rounded-xl border border-ink/84 bg-paper p-[clamp(0.4375rem,2.4vw,0.625rem)] pb-3 text-ink shadow-[1.5px_2px_0_0_rgb(20_20_20/86%)] tablet:rounded-2xl tablet:border-[1.3px] tablet:px-4.5 tablet:py-3.75 dark:border-line dark:bg-raised dark:text-ivory"
             >
-              <h4 className="flex items-center gap-[clamp(0.25rem,1.6vw,0.4375rem)] font-heading text-[clamp(0.6875rem,3.4vw,0.875rem)] font-bold tracking-[-0.02em] tablet:gap-3 tablet:text-lg xl:text-[21px]">
+              <h4 className="flex items-center gap-[clamp(0.25rem,1.6vw,0.4375rem)] font-heading text-[clamp(0.75rem,3.6vw,0.9375rem)] font-bold tracking-[-0.02em] tablet:gap-3 tablet:text-lg xl:text-[21px]">
                 <span
                   aria-hidden="true"
                   className={cn(

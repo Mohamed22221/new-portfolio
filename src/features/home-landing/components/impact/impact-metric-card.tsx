@@ -28,7 +28,7 @@ export function ImpactMetricCard({
         cardClassName,
       )}
     >
-      <dt className="order-2 mt-1.5 font-heading text-[clamp(0.625rem,2.8vw,0.75rem)] leading-[1.3] font-bold whitespace-nowrap uppercase sm:text-sm tablet:text-base lg:mt-3.5 lg:text-[clamp(0.875rem,1.25vw,1.125rem)]">
+      <dt className="order-2 mt-1.5 font-heading text-[clamp(0.6875rem,3.1vw,0.8125rem)] leading-[1.3] font-bold whitespace-nowrap uppercase sm:text-sm tablet:text-base lg:mt-3.5 lg:text-[clamp(0.875rem,1.25vw,1.125rem)]">
         {label}
       </dt>
       <dd className="order-1 flex flex-col items-center">
@@ -47,11 +47,11 @@ export function ImpactMetricCard({
             )}
           />
         </span>
-        <span className="mt-2 font-heading text-[2.875rem] leading-[1.1] font-bold tracking-[-0.05em] [--enter-delay:var(--card-delay,0s)] tablet:text-6xl lg:mt-3 lg:text-[clamp(3.5rem,4.9vw,4.375rem)] lg:leading-none">
+        <span className="mt-2 font-heading text-[2.875rem] leading-[1.1] font-bold tracking-[-0.05em] [--enter-delay:var(--card-delay,0s)] tablet:text-6xl lg:mt-3 lg:text-[clamp(3rem,2.92vw,4.375rem)] lg:leading-none">
           <ImpactValue value={value} />
         </span>
       </dd>
-      <dd className="order-3 mt-1.5 text-[clamp(0.625rem,2.8vw,0.75rem)] text-copy group-raised/metric:text-body-ink sm:text-sm lg:mt-2 lg:text-[clamp(0.875rem,1.12vw,1rem)]">
+      <dd className="order-3 mt-1.5 text-[clamp(0.6875rem,3.1vw,0.8125rem)] text-copy group-raised/metric:text-body-ink sm:text-sm lg:mt-2 lg:text-[clamp(0.875rem,1.12vw,1rem)]">
         {description}
         <ImpactTally tally={tally} accentClassName={accentClassName} />
       </dd>

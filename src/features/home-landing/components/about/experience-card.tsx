@@ -87,7 +87,7 @@ export function ExperienceCard({
             className="h-19.25 w-full rounded-[13px] object-cover sm:h-auto lg:h-[clamp(7rem,14.9dvh,8.5rem)] tablet-portrait:h-auto"
           />
           <div className="px-1.5 pt-3 pb-3 tablet:px-3 tablet:pt-5 tablet:pb-6">
-            <p className="flex gap-[1em] text-[clamp(0.5625rem,2.45vw,0.6563rem)] leading-[1.3] font-semibold tracking-[0.08em] whitespace-nowrap text-copy uppercase tablet:gap-4 tablet:text-xs">
+            <p className="flex gap-[1em] text-[clamp(0.5625rem,2.75vw,0.6875rem)] leading-[1.3] font-semibold tracking-[0.08em] whitespace-nowrap text-copy uppercase tablet:gap-4 tablet:text-[13px]">
               {experience.period}
               <span aria-hidden="true">/</span>
               {experience.location}

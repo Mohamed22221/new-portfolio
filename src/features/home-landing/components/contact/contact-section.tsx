@@ -7,12 +7,18 @@ import { ContactLinks } from "@/features/home-landing/components/contact/contact
 
 export function ContactSection() {
   return (
-    <Section id="contact" surface="linen" aria-labelledby="contact-title">
-      <Container className="grid grid-cols-1 lg:grid-cols-[minmax(0,743fr)_minmax(0,576fr)] lg:gap-x-[clamp(2.5rem,7vw,6.25rem)]">
+    <Section
+      id="contact"
+      surface="linen"
+      aria-labelledby="contact-title"
+      // Room for the seal on the edge of the footer
+      className="pb-16 lg:pb-22"
+    >
+      <Container className="grid grid-cols-1 lg:grid-cols-[minmax(0,690fr)_minmax(0,640fr)] lg:gap-x-[clamp(2.5rem,3.4vw,5rem)]">
         <div className="max-lg:text-center">
           <h2
             id="contact-title"
-            className="font-heading text-[2.4375rem] leading-[1.2] font-bold tracking-[-0.03em] tablet:text-6xl lg:text-[clamp(2.75rem,4.2vw,3.875rem)]"
+            className="font-heading text-[clamp(1.3125rem,6.4vw,1.625rem)] leading-[1.2] font-bold tracking-[-0.03em] tablet:text-4xl lg:text-title"
           >
             {contactIntro.title}
           </h2>
@@ -21,7 +27,7 @@ export function ContactSection() {
           </p>
         </div>
 
-        <ContactEnvelope className="mx-auto mt-6 w-full max-w-88 tablet:max-w-110 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:mt-0 lg:max-w-none lg:self-center" />
+        <ContactEnvelope className="mx-auto mt-6 w-full max-w-88 tablet:max-w-110 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:mt-0 lg:max-w-[clamp(34.375rem,31.7vw,47.5rem)] lg:self-center" />
 
         <div className="relative mt-9 mr-1 rounded-[17px] border-2 border-ink bg-ivory p-4 pt-6 text-ink shadow-offset-sm tablet:p-6.5 lg:mt-7.5 lg:rounded-[21px] lg:pb-5.5 dark:border-line dark:bg-popover dark:text-ivory">
           <span

@@ -27,7 +27,7 @@ export function AboutSection() {
               <div className="flex items-center gap-3 xl:gap-2.5">
                 <h2
                   id="about-title"
-                  className="font-heading text-[clamp(1.5rem,6.6vw,1.75rem)] leading-[1.2] font-bold tracking-[-0.04em] whitespace-nowrap tablet:text-section"
+                  className="font-heading text-[clamp(1.25rem,5.75vw,1.5rem)] leading-[1.2] font-bold tracking-[-0.04em] whitespace-nowrap tablet:text-4xl lg:text-section"
                 >
                   About me.
                 </h2>

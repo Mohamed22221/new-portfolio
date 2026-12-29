@@ -21,7 +21,7 @@ export function HeroSection() {
   });
 
   return (
-    <Section id="home" surface="linen" className="pt-17.5 pb-0 lg:pt-23.5 lg:pb-0">
+    <Section id="home" surface="linen" isFullSize className="pt-17.5 pb-0 lg:pt-23.5 lg:pb-0">
       <Container className="pt-18.75 pb-section tablet:pt-24 lg:py-[clamp(1.5rem,9dvh,5rem)] tablet-portrait:pt-24">
         <div className="mx-auto w-full max-w-95.5 sm:max-w-136 tablet:max-w-none">
           <div className="relative pb-14.75 tablet:pb-[clamp(3.25rem,8.5dvh,5.5rem)] lg:pb-[clamp(3rem,8.1dvh,4.625rem)] tablet-portrait:pb-[clamp(4.5rem,8dvh,7rem)]">

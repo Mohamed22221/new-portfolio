@@ -11,7 +11,7 @@ export function AboutSummary() {
 
   return (
     <div className="max-w-151 tablet-portrait:max-w-none">
-      <p className="mb-3.5 flex items-center gap-2.5 text-[13px] font-semibold tracking-[0.08em] text-copy uppercase max-lg:hidden">
+      <p className="mb-3.5 flex items-center gap-2.5 text-sm font-semibold tracking-[0.08em] text-copy uppercase max-lg:hidden">
         <Image
           src="/images/hero/mohamed-hamdy.webp"
           alt=""
@@ -22,7 +22,7 @@ export function AboutSummary() {
         />
         {eyebrow}
       </p>
-      <h3 className="font-heading text-[clamp(1.375rem,6.6vw,1.75rem)] leading-[1.2] font-bold tracking-[-0.04em] text-balance tablet:text-[clamp(2.125rem,4.75vw,2.75rem)] lg:text-[clamp(2.25rem,min(3.7vw,6.6dvh),3.75rem)] lg:leading-[1.1]">
+      <h3 className="font-heading text-[clamp(1.375rem,6.6vw,1.75rem)] leading-[1.2] font-bold tracking-[-0.04em] text-balance tablet:text-[clamp(2.125rem,4.75vw,2.75rem)] lg:text-[clamp(2.25rem,min(2.5vw,6.6dvh),3.75rem)] lg:leading-[1.1]">
         <span className="whitespace-nowrap">{heading}</span>{" "}
         <span className="max-tablet:sr-only">{headingEnd}</span>
       </h3>

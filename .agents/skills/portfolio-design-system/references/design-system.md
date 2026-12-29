@@ -72,8 +72,8 @@ These decisions replace the Figma hero where they differ. Figma still shows the 
 - On page load the greeting, name, role and description start blurred and sharpen in order: the heading letter by letter, the description word by word. The portrait pops in after the greeting. It plays once.
 - Card icons move only on hover. The skills band slows to a stop on hover instead of stopping at once.
 - The skills band pauses on hover, moves by drag, swipe, trackpad or arrow keys, and stops or restarts on click, tap or Space. It has no pause button.
-- The top bar and the mobile dock are solid Ivory with an ink outline and a 3 px offset shadow, instead of gray glass, so they look the same over light and dark sections. In dark they use the raised surface and its line. The dock's current item is a Butter pill with an ink outline.
-- The top bar sits 16 px from the top on wide screens and 10 px on narrow screens.
+- The top bar and the mobile dock are solid Ivory with an ink outline and a 3 px offset shadow, instead of gray glass, so they look the same over light and dark sections. In dark they are a deep Butter, `bar-dark`, with a lighter `bar-dark-line` outline, so they stand out from the page. The dock shows a label under each icon, 61 px high in all, and a small Butter tab hangs from its top edge over the current item.
+- The top bar floats 16 px from the top on wide screens. Below 1024 px it is attached to the top edge of the screen and rounded only at the bottom, and the dock is attached to the bottom edge and rounded only at the top, both by 20 px.
 - The hero is as tall as its content on every screen. It never fills the viewport, and the skills band closes it.
 - The theme toggle plays one short, muted note, like a fingertip on wood. No quick clicks, ringing bells or gliding tones.
 - On wide screens the three hero cards are horizontal, like the mobile ones, and about 106 px high instead of 212 px, so the skills band shows on laptop screens.
@@ -85,7 +85,7 @@ These decisions replace the Figma hero where they differ. Figma still shows the 
 
 These decisions replace the Figma sections where they differ. Figma still shows the earlier version.
 
-- Every section is as tall as its content, never the viewport. The sections after the hero have the same space above and below: 80 px from 1024 px wide and 48 px below it.
+- Every section is as tall as its content, never the viewport. The sections after the hero have the same space above and below: 80 px in the 2400 px view and less on narrower screens, down to 48 px.
 - The professional summary says Full-Stack, like the hero. The employer job titles stay as in the CV. The years metric says Full-stack engineering.
 - Company names use normal capitalization: Leaderline, not LEADERLINE.
 - The employer cards form a deck. The edges behind the front card are the next (Sky, right) and previous (Butter, left) employers. A swipe, a mouse drag, an arrow, an edge or a tab turns the front card to the back.
@@ -112,3 +112,12 @@ These decisions replace the Figma sections where they differ. Figma still shows 
 - The contact form sends through the mailbox in `.env.example`. If it can't send, it keeps the message and offers the visitor's own email app.
 - The seal on the edge of the footer turns slowly around its envelope.
 - Links to sections use `SectionLink`, because a Next.js link does nothing when the address already ends in that section.
+
+## Size on every screen
+
+- The hero has its own sizes. Every other section and the footer use `zoom-content`, one factor for their text, spacing and cards together: 100% at 2400 px wide, 88% at 1920 px, 85% at 1440 px, and 88 to 90% on tablets and phones. At 1440 px their content is as wide as the hero cards. Side gutters keep their size on screen, so every edge lines up.
+- From 1024 px wide the top bar is as wide as the sections and uses `zoom-bar`, a fifth larger than they are. Its links are about 17 px on laptops.
+- Section titles use `text-title` from 1024 px up, which also follows the screen: about 62 px at 2400 px wide, 44 px at 1920 px and 37 px at 1440 px. On phones they are about 22 px, and Selected projects about 18 px because it shares its row with the view switch.
+- After the zoom, labels stay near 11 px on wide screens and 10 px on phones, and form fields stay at 16 px on phones and tablets so iOS doesn't zoom the page.
+- The page ends on the same linen as Contact. The footer is only the dark panel, and its seal overlaps the end of Contact.
+- The envelope is a third larger than the scale alone would make it.

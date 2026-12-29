@@ -82,7 +82,7 @@ export function StoryPlayer({ className }: StoryPlayerProps) {
               </>
             )}
           </p>
-          <p className="text-[11px] tabular-nums max-[22.5rem]:hidden @lg:text-sm">
+          <p className="text-[11px] tabular-nums max-[22.5rem]:hidden lg:text-xs @lg:text-sm">
             {formatTime(time)}
             <span className="hidden @lg:inline"> / {formatTime(duration)}</span>
           </p>

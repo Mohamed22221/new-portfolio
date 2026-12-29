@@ -12,7 +12,7 @@ export function ImpactSection() {
         <header className="flex items-center justify-between lg:h-15 lg:justify-start">
           <h2
             id="impact-title"
-            className="font-heading text-[clamp(1.625rem,8.14vw,2.1875rem)] leading-[1.2] font-bold tracking-[-0.04em] whitespace-nowrap tablet:text-5xl lg:text-[4rem]"
+            className="font-heading text-[clamp(1.3125rem,6.4vw,1.625rem)] leading-[1.2] font-bold tracking-[-0.04em] whitespace-nowrap tablet:text-4xl lg:text-title"
           >
             Impact in Numbers
           </h2>

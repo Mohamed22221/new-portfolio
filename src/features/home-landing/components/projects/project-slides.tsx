@@ -80,7 +80,7 @@ export function ProjectSlides() {
 
       <div
         ref={viewportRef}
-        className="mt-3 cursor-grab overflow-hidden rounded-[18px] active:cursor-grabbing lg:mt-4.25 lg:rounded-[26px]"
+        className="mt-3 cursor-grab overflow-hidden rounded-[18px] pb-px active:cursor-grabbing lg:mt-4.25 lg:rounded-[26px]"
       >
         <ul className="-ml-4 flex touch-pan-y touch-pinch-zoom">
           {projects.map((project, index) => (

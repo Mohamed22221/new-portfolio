@@ -12,7 +12,7 @@ export function ProjectsSection() {
             <div className="flex items-center gap-3 lg:gap-12">
               <h2
                 id="projects-title"
-                className="font-heading text-[clamp(1.0625rem,5.2vw,1.5625rem)] leading-[1.25] font-bold tracking-[-0.03em] whitespace-nowrap tablet:text-5xl lg:text-[3.6875rem] lg:tracking-[-0.04em]"
+                className="font-heading text-[clamp(1.0625rem,5.1vw,1.375rem)] leading-[1.25] font-bold tracking-[-0.03em] whitespace-nowrap tablet:text-4xl lg:text-title"
               >
                 Selected projects.
               </h2>

@@ -49,7 +49,7 @@ export function SkillsWall({ className }: { className?: string }) {
                 technology={technology}
                 className="size-[6.1cqw] transition-transform duration-250 ease-out motion-reduce:transition-none lg:group-hover/tile:-translate-y-[1.7cqw] lg:group-hover/tile:scale-85"
               />
-              <span className="absolute inset-x-1 bottom-[1.3cqw] flex h-[2lh] items-center justify-center text-center text-[max(0.625rem,1.7cqw)] leading-[1.1] font-semibold tracking-[-0.02em] opacity-0 transition-opacity duration-250 max-lg:sr-only lg:group-hover/tile:opacity-100">
+              <span className="absolute inset-x-1 bottom-[1.3cqw] flex h-[2lh] items-center justify-center text-center text-[max(0.75rem,1.9cqw)] leading-[1.1] font-semibold tracking-[-0.02em] opacity-0 transition-opacity duration-250 max-lg:sr-only lg:group-hover/tile:opacity-100">
                 {technologies[technology]}
               </span>
             </li>

@@ -8,6 +8,7 @@
 @import "./config/backgrounds.css";
 @import "./config/typography.css";
 @import "./config/spacing.css";
+@import "./config/zoom.css";
 @import "./config/breakpoints.css";
 @import "./config/shadows.css";
 @import "./config/radius.css";

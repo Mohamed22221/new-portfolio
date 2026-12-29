@@ -15,7 +15,7 @@ export function SkillsSection() {
         <div>
           <h2
             id="skills-title"
-            className="font-heading text-[clamp(1.75rem,9.1vw,2.4375rem)] leading-[1.2] font-bold tracking-[-0.03em] whitespace-nowrap tablet:text-6xl lg:text-[clamp(2.375rem,4vw,3.75rem)] lg:tracking-[-0.04em]"
+            className="font-heading text-[clamp(1.3125rem,6.4vw,1.625rem)] leading-[1.2] font-bold tracking-[-0.03em] whitespace-nowrap tablet:text-4xl lg:text-title"
           >
             {skillsIntro.title}
           </h2>

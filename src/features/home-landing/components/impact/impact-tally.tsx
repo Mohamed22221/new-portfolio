@@ -25,7 +25,7 @@ export function ImpactTally({ tally, accentClassName }: ImpactTallyProps) {
           <span
             key={code}
             className={cn(
-              "block border-[1.5px] border-ink px-0.75 font-heading text-[10px] leading-[1.4] font-bold transition-colors duration-300 group-raised/metric:bg-paper sm:text-xs tablet:border-2 tablet:px-1.25 tablet:text-sm",
+              "block border-[1.5px] border-ink px-0.75 font-heading text-[11.5px] leading-[1.4] font-bold transition-colors duration-300 group-raised/metric:bg-paper sm:text-xs tablet:border-2 tablet:px-1.25 tablet:text-sm",
               accentClassName,
             )}
           >

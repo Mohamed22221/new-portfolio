@@ -12,6 +12,7 @@ export const cn = createCn({
         "mobile-title",
         "hero-greeting",
         "hero-role",
+        "title",
         "section",
         "card-title",
         "body",

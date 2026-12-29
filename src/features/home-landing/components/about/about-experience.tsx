@@ -79,7 +79,7 @@ export function AboutExperience({
           {...dragScroll}
           // All five tabs share the row while their text fits. Below that they keep their width and the
           // row scrolls. The small padding keeps shadows and focus rings from being cut off.
-          className="relative -mx-0.5 -my-1 grid snap-x snap-proximity [scrollbar-width:none] auto-cols-[minmax(4.5rem,1fr)] grid-flow-col gap-1.25 overflow-x-auto scroll-smooth px-0.5 py-1 data-dragging:snap-none data-dragging:scroll-auto motion-reduce:scroll-auto tablet:-mx-1 tablet:auto-cols-[minmax(8rem,1fr)] tablet:gap-3 tablet:px-1 lg:auto-cols-[minmax(9.75rem,1fr)] min-[88rem]:gap-5.5"
+          className="relative -mx-0.5 -my-1 grid snap-x snap-proximity [scrollbar-width:none] auto-cols-[minmax(5rem,1fr)] grid-flow-col gap-1.25 overflow-x-auto scroll-smooth px-0.5 py-1 data-dragging:snap-none data-dragging:scroll-auto motion-reduce:scroll-auto tablet:-mx-1 tablet:auto-cols-[minmax(8rem,1fr)] tablet:gap-3 tablet:px-1 lg:auto-cols-[minmax(9.75rem,1fr)] min-[88rem]:gap-5.5"
         >
           {experiences.map(({ id: key, company, shortCompany, years, shortYears }, index) => (
             <button
@@ -99,11 +99,11 @@ export function AboutExperience({
                   : "bg-paper hover:bg-butter tablet:shadow-[1px_1px_0_0_var(--color-ink)]",
               )}
             >
-              <span className="text-[10px] leading-tight whitespace-nowrap text-body-ink tablet:text-sm">
+              <span className="text-[11.5px] leading-tight whitespace-nowrap text-body-ink tablet:text-sm">
                 <span className="tablet:hidden">{shortYears}</span>
                 <span className="max-tablet:hidden">{years}</span>
               </span>
-              <span className="text-[11px] leading-tight font-semibold tracking-[-0.01em] whitespace-nowrap tablet:text-[13px] lg:text-base xl:text-[15px] min-[88rem]:text-[17px]">
+              <span className="text-xs leading-tight font-semibold tracking-[-0.01em] whitespace-nowrap tablet:text-[13px] lg:text-base xl:text-[15px] min-[88rem]:text-[17px]">
                 <span className="tablet:hidden">{shortCompany}</span>
                 <span className="max-tablet:hidden">{company}</span>
               </span>

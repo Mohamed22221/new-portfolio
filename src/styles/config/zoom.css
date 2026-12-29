@@ -1,0 +1,62 @@
+/*
+ * The design is drawn for a very wide screen, and it feels too large on others. One factor makes the
+ * text, spacing and cards of a section smaller together, so the page takes a similar share of every
+ * screen. Browsers without `zoom` show the full size.
+ */
+:root {
+  --content-zoom: 0.9;
+}
+
+@media (width >= 44rem) {
+  :root {
+    --content-zoom: 0.88;
+  }
+}
+
+@media (width >= 64rem) {
+  :root {
+    --content-zoom: 0.9;
+  }
+}
+
+@media (width >= 80rem) {
+  :root {
+    --content-zoom: 0.85;
+  }
+}
+
+@media (width >= 110rem) {
+  :root {
+    --content-zoom: 0.88;
+  }
+}
+
+@media (width >= 128rem) {
+  :root {
+    --content-zoom: 0.92;
+  }
+}
+
+@media (width >= 140rem) {
+  :root {
+    --content-zoom: 0.96;
+  }
+}
+
+@media (width >= 150rem) {
+  :root {
+    --content-zoom: 1;
+  }
+}
+
+@utility zoom-content {
+  /* For sizes that must not change on screen: divide them by this. */
+  --zoom: var(--content-zoom);
+  zoom: var(--zoom);
+}
+
+/* The top bar on wide screens. It follows the screen like the sections, a step larger than them. */
+@utility zoom-bar {
+  --zoom: min(var(--content-zoom) * 1.2, 1.1);
+  zoom: var(--zoom);
+}

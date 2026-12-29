@@ -23,10 +23,11 @@ const footerLinks = [
 
 export function SiteFooter() {
   return (
-    // The space at the bottom keeps the links clear of the mobile dock.
+    // The space at the bottom keeps the last line above the mobile dock, which is 61px high plus the
+    // phone's own safe area.
     <footer
       id="footer"
-      className="relative isolate zoom-content pt-16 pb-24 text-midnight-title lg:pt-14 lg:pb-10"
+      className="relative isolate zoom-content pt-16 pb-[calc((6.25rem+env(safe-area-inset-bottom))/var(--zoom))] text-midnight-title lg:pt-14 lg:pb-10"
     >
       <Surface variant="midnight" />
       <Container size="narrow" className="relative">
@@ -65,7 +66,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col-reverse items-center justify-between gap-6 border-t border-paper/48 pt-6 lg:mt-16 lg:flex-row lg:pt-7">
+        <div className="mt-20 flex flex-col-reverse items-center justify-between gap-6 border-t border-paper/48 pt-6 lg:mt-16 lg:flex-row lg:pt-7">
           <p className="text-[15px] text-midnight-copy lg:text-[17px]">© 2026 {siteConfig.name}</p>
           <nav aria-label="Footer" className="max-lg:w-full">
             <ul className="flex items-center justify-between lg:gap-10">

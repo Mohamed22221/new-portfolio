@@ -35,7 +35,7 @@ export function HeroIntro() {
             height={94}
             loading="eager"
             quality={90}
-            sizes="128px"
+            sizes="(max-width: 639px) 54px, 128px"
             className="size-[1.6875em] shrink-0 rounded-full border-[1.4px] border-ink bg-sky object-cover [--enter-delay:0.55s] motion-safe:animate-pop lg:size-[1.3623em]"
           />
           <span className="[--enter-delay:0.7s]">

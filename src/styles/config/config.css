@@ -1,6 +1,21 @@
 /* Dark mode is switched with data-theme="dark" on <html> (Soft Canvas handoff). */
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
+/*
+ * An element that lifts under a mouse, or after a tap where there is no hover. A tap needs a script
+ * to set `data-raised`. `group-raised` works too.
+ */
+@custom-variant raised {
+  &:hover {
+    @media (hover: hover) {
+      @slot;
+    }
+  }
+  &[data-raised] {
+    @slot;
+  }
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;

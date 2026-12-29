@@ -3,12 +3,82 @@
  * --float-*, --enter-* and --marquee-* variables. Always use them behind `motion-safe:`.
  */
 @theme inline {
-  /* One-time entrances. Set --enter-delay to play them in order. */
+  /* One-time entrances. Set --enter-delay to play them in order, and --enter-play to paused to hold
+     them on their first frame. */
   /* Sharpens blurred text. Pieces with a rising reveal-step-* start one after another. */
   --animate-focus: focus var(--focus-duration, 0.65s) cubic-bezier(0.45, 0, 0.4, 1)
     calc(var(--enter-delay, 0s) + var(--reveal-step, 0) * 40ms) backwards;
   /* Pops in with a slight overshoot */
-  --animate-pop: pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) var(--enter-delay, 0s) backwards;
+  --animate-pop: pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) var(--enter-delay, 0s) backwards
+    var(--enter-play, running);
+  /* Rolls a column of digits from its first line to its last, where it rests */
+  --animate-roll: roll 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) var(--enter-delay, 0s) backwards
+    var(--enter-play, running);
+
+  /* One hop. Neighbors with a rising reveal-step-* hop one after another. */
+  --animate-hop: hop 0.45s ease calc(var(--reveal-step, 0) * 55ms);
+  /* Turns a globe's meridian */
+  --animate-turn: turn 1.4s infinite;
+
+  @keyframes roll {
+    from {
+      transform: translateY(calc(100% - 1lh));
+    }
+  }
+
+  @keyframes hop {
+    50% {
+      transform: translateY(-0.3rem);
+    }
+  }
+
+  @keyframes turn {
+    0% {
+      transform: scaleX(1);
+      animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
+    }
+    50% {
+      transform: scaleX(0);
+      animation-timing-function: cubic-bezier(0.1, 0.4, 0.5, 1);
+    }
+    100% {
+      transform: scaleX(1);
+    }
+  }
+
+  /*
+   * Takes the front card of a deck out to one side and tucks it in at the back, where the element's
+   * own classes place it. --tuck-from is the pixels it was already dragged. Set --tuck-to to 1 to
+   * leave on the right.
+   */
+  --animate-tuck: tuck 0.6s;
+
+  @keyframes tuck {
+    0% {
+      z-index: 40;
+      background-color: var(--popover);
+      border-color: var(--border);
+      opacity: 1;
+      scale: 1;
+      translate: calc(var(--tuck-from, 0) * 1px) 0;
+      rotate: calc(var(--tuck-from, 0) * 0.03deg);
+      pointer-events: none;
+      animation-timing-function: cubic-bezier(0.3, 0.7, 0.4, 1);
+    }
+    45% {
+      z-index: 40;
+      background-color: var(--popover);
+      opacity: 1;
+      scale: 0.98;
+      translate: calc(var(--tuck-to, -1) * 76%) 2%;
+      rotate: calc(var(--tuck-to, -1) * 13deg);
+      pointer-events: none;
+      animation-timing-function: cubic-bezier(0.5, 0, 0.3, 1);
+    }
+    46% {
+      z-index: 1;
+    }
+  }
 
   @keyframes focus {
     from {

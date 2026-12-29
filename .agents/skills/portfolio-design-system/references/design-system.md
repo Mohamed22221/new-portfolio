@@ -73,9 +73,26 @@ These decisions replace the Figma hero where they differ. Figma still shows the 
 - Card icons move only on hover. The skills band slows to a stop on hover instead of stopping at once.
 - The skills band pauses on hover, moves by drag, swipe, trackpad or arrow keys, and stops or restarts on click, tap or Space. It has no pause button.
 - The top bar sits 16 px from the top on wide screens and 10 px on narrow screens.
-- Above 2200 px wide, the hero uses 70% of the viewport height.
+- The hero is as tall as its content on every screen. It never fills the viewport, and the skills band closes it.
 - The theme toggle plays a short, quiet switch sound.
 - On wide screens the three hero cards are horizontal, like the mobile ones, and about 106 px high instead of 212 px, so the skills band shows on laptop screens.
-- Phones show two cards, without Get in touch. Portrait tablets show all three stacked at full width, with larger type and cards that grow with the screen height, so the hero fills it. Landscape tablets show three in a row. Tablets keep the mobile top bar and dock below 1024 px.
+- Phones show two cards, without Get in touch. Portrait tablets show all three stacked at full width, with larger type and cards that grow with the screen height. Landscape tablets show three in a row. Tablets keep the mobile top bar and dock below 1024 px.
 - The Express icon comes from Devicon (MIT), because the design has none.
 - On wide screens the skills band is 72 px high with 34 px type, instead of 100 px and 49 px.
+
+## Approved About and Impact changes in code
+
+These decisions replace the Figma sections where they differ. Figma still shows the earlier version.
+
+- Every section is as tall as its content, never the viewport. The sections after the hero have the same space above and below: 80 px from 1024 px wide and 48 px below it.
+- The professional summary says Full-Stack, like the hero. The employer job titles stay as in the CV. The years metric says Full-stack engineering.
+- Company names use normal capitalization: Leaderline, not LEADERLINE.
+- The employer cards form a deck. The edges behind the front card are the next (Sky, right) and previous (Butter, left) employers. A swipe, a mouse drag, an arrow, an edge or a tab turns the front card to the back.
+- The story player and Download CV share one Sky pill on every screen, as in the mobile frame, without the file size.
+- The Listen to my story player says Coming soon when pressed, until the recording's path is set in `about-content.ts`. Load More stays hidden until there is an experience page.
+- The five employer illustrations are AVIF files at three times their 416 × 136 size, one set for both themes.
+- Below 1280 px the employer tabs sit on their own row, inside the container. Phones keep the small Figma tabs. When the screen is too narrow for all five, the tabs keep their width and the row scrolls by swiping or dragging. The selected tab moves to the middle.
+- Below 1024 px and on portrait tablets, the card sits under the summary.
+- Impact cards count their number out in small marks: five bars, the country codes SA, DE, TR and KW, eight tiles and five stars. The numbers roll up from 0 once, when the section first scrolls into view.
+- In the dark theme the impact cards use the same dark surface and border as the About cards, with the pastel shadows, tiles and marks unchanged.
+- Under a mouse, or for a moment after a tap, an impact card lifts, its shadow grows, it fills with its own pastel and its icon moves. Reduced motion keeps only the color.

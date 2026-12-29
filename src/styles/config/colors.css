@@ -11,6 +11,16 @@
   --color-mint: #d4f4e9;
   --color-rose: #fce3ed;
 
+  /* Stronger pastels: icon tiles and the selected tab, then the offset shadows of the metric cards */
+  --color-butter-strong: #ffe785;
+  --color-sky-strong: #c2e3ff;
+  --color-mint-strong: #b0f1d5;
+  --color-rose-strong: #ffc9d9;
+  --color-butter-shadow: #ffdf6e;
+  --color-sky-shadow: #94cfff;
+  --color-mint-shadow: #85e6be;
+  --color-rose-shadow: #ffa9c4;
+
   --color-midnight: #040405;
   --color-charcoal: #121213;
   --color-fog: #d7d7d7;

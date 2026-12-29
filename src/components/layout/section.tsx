@@ -8,12 +8,16 @@ interface SectionProps extends ComponentProps<"section"> {
   surface?: SurfaceVariant;
 }
 
-/** Full-width page section. Put a Container inside it when the content needs the page width. */
+/**
+ * Full-width page section, as tall as its content, with the same space above and below in every
+ * section. Links to it stop where the fixed top bar doesn't cover its title. Put a Container inside
+ * it when the content needs the page width.
+ */
 export function Section({ surface, className, children, ...props }: SectionProps) {
   return (
     <section
       className={cn(
-        "relative isolate w-full",
+        "relative isolate w-full scroll-mt-10 py-section lg:scroll-mt-8 lg:py-section-wide",
         surface === "midnight" && "text-midnight-title",
         className,
       )}

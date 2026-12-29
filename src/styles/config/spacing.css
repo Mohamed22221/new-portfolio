@@ -14,4 +14,8 @@
   /* Side padding of Container: Figma "Layout/Mobile inset", then the handoff value from md up */
   --spacing-gutter: 24px;
   --spacing-gutter-wide: 32px;
+
+  /* Space above and below the content of every Section, then the value from lg up */
+  --spacing-section: 48px;
+  --spacing-section-wide: 80px;
 }

@@ -64,6 +64,7 @@ Before any work on icons, logos, or skill marks, read `.agents/skills/portfolio-
 - Each route group's layout renders `<SiteNavigation items={…} />` with its own links, typed as `NavItem[]` in `src/config/navigation.ts`. The root layout has no navigation.
 - Keep the navigation on the server. Only `ThemeToggle` and `NavActiveMarker` are client components, and `NavActiveMarker` stays inside `<Suspense fallback={null}>`. Never call `usePathname()` higher up.
 - Every section sets its own background: `<Section surface="linen">` or `<Section surface="midnight">` from `@/components/layout/section`. Never put a background on the page or root layout.
+- A section is as tall as its content. `Section` sets the same space above and below everywhere (`py-section`, 48px, and `py-section-wide`, 80px, from `lg` up). Never give a section a viewport height, or its own vertical padding. Only the hero has its own padding, because it starts under the top bar and ends with the skills band.
 - Use `linen` for Home, About, Projects, and Contact, `midnight` for Impact and Skills, and `linen-soft` for the footer with a `midnight` panel inside it.
 - Wrap content in `<Container>` from `@/components/providers/container` only where the design uses the page width. Leave full-width content, such as the marquee, outside it. Use `size="narrow"` for the navigation and footer.
 - On `midnight`, use `text-midnight-title` and `text-midnight-copy`. The theme-aware text colors turn dark there in light mode.

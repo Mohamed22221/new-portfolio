@@ -1,0 +1,35 @@
+/* Primitive colors, from the Figma variables "MH Soft Canvas" and "MH Soft Canvas · Dark". */
+@theme {
+  --color-ink: #18191a;
+  /* Figma "Body". Renamed because text-body is the body text size. */
+  --color-body-ink: #3c3d3f;
+  --color-paper: #ffffff;
+  --color-ivory: #fffcf4;
+
+  --color-butter: #ffe8a3;
+  --color-sky: #def0fe;
+  --color-mint: #d4f4e9;
+  --color-rose: #fce3ed;
+
+  --color-midnight: #040405;
+  --color-charcoal: #121213;
+  --color-fog: #d7d7d7;
+  --color-mist: #ececec;
+
+  /* Dark theme surfaces: Figma "panel", "raised", "line" and "muted" */
+  --color-panel: #18191a;
+  --color-raised: #292a2b;
+  --color-line: #626365;
+  --color-silver: #bdbec0;
+
+  /* Current item in the mobile dock: white at 67% over its own shadow, as Figma renders it */
+  --color-marker-fill: rgb(235 232 229 / 75%);
+
+  /* MH monogram */
+  --color-brand-navy: #15263d;
+  --color-brand-blue: #4f7fb8;
+
+  /* Text on the Midnight surface: the same in both themes */
+  --color-midnight-title: #fefeff;
+  --color-midnight-copy: #d4d4d5;
+}

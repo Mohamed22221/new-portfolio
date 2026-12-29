@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Tailwind configuration only. Style components with utilities, not CSS here. */
+@import "./config/config.css";
+@import "./config/shadcn.css";
+@import "./config/theme.css";
+@import "./config/colors.css";
+@import "./config/backgrounds.css";
+@import "./config/typography.css";
+@import "./config/spacing.css";
+@import "./config/breakpoints.css";
+@import "./config/shadows.css";
+@import "./config/radius.css";
+@import "./config/animations.css";

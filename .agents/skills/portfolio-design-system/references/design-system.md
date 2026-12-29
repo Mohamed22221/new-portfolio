@@ -1,0 +1,63 @@
+# Portfolio Landing 2 · Soft Canvas
+
+[Soft Canvas](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=82-29476) is the approved design. Keep older Orbit work in [Drafts](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=95-113491). Preserve the legacy source components when working with their linked instances.
+
+## Figma map
+
+- [Sections](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=82-29476) contains the individual editable frames and the alternative Projects grid.
+- [Full page](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=95-113490) contains desktop and mobile compositions. Use these for presentation and image exports.
+- [Prototypes](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=82-37634) contains the fixed navigation, interaction states and scrolling flows.
+- [Foundations](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=95-117171), [Components](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=95-117172) and [Layout](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=95-117173) are on page 02. Use MH Soft Canvas variables and Soft Canvas text and paint styles.
+- [Assets](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=95-117751) contains skill tiles, identity artwork, original project images and surface samples.
+- [Legacy Orbit](legacy-orbit.md) documents the archived design only.
+
+## Layout
+
+Use the same order in the individual frames, full-page compositions and prototypes. Keep the long compositions and prototypes aligned after edits. The long frames are separate compositions. Update their matching layers when editing individual sections.
+
+| Section | Desktop y / height | Mobile y / height |
+| --- | --- | --- |
+| Hero with marquee | 0 / 911 | 0 / 850 |
+| About | 911 / 911 | 850 / 850 |
+| Impact in Numbers | 1822 / 513 | 1700 / 519 |
+| Projects | 2335 / 911 | 2219 / 850 |
+| Behind the Interface | 3246 / 911 | 3069 / 850 |
+| Get in touch | 4157 / 911 | 3919 / 1180 |
+| Footer | 5068 / 824 | 5099 / 736 |
+
+Use Space Grotesk Bold for display type and Inter for UI copy. Keep the visible paper, ink outlines, colored offset shadows and soft pastel accents. The main layout uses a centered 1440 px container at 1920 and 382 px at 430. Treat full bleed as viewport width. Use the actual browser viewport when coding responsive screens.
+
+## Portfolio Landing 02 / Soft Canvas only
+
+Use the shared Figma paint style Soft Canvas / Midnight for Impact in Numbers, Behind the Interface and the dark footer panel on both viewports. CSS equivalent is linear-gradient(180deg, #040405, #0c0c0d 24%, #121213 39%, #0c0c0d 72%, #040405). Keep the light tiles and original heading typography. Use #fefeff headings and #d4d4d5 supporting text against Midnight. Use the shared Soft Canvas / Fog glass style for navigation.
+Overlay the original Linen weave at 9.5% opacity (exposure -0.62, contrast 0.68, saturation -1) on Midnight in all three sections. Use white metric cards with ink outlines and solid shadows matching each icon (#FFDF6E, #94CFFF, #85E6BE, #FFA9C4). Offset 8px on both axes for wide screens and 4px for mobile.
+
+### Soft Canvas / Behind the Interface
+
+Use the left-aligned Contact heading style. Show the learning timeline for Node.js and MongoDB (Learning now), then PostgreSQL, NestJS and DevOps (Up Next), with Become a Full-Stack Engineer as the goal. No invented percentages. Render the 42 skill tiles as six alternating vertical columns on the right, stacked below the timeline across the full 382 px mobile container. Fade the vertical edges and loop each seven-tile period over 9.8s. Allow pause and respect reduced motion.
+
+### Soft Canvas / Compact impact and career navigation
+
+Impact in Numbers alone is exempt from the viewport minimum. Use a content-height band between About and Projects (513 px wide-layout height and 519 px mobile-layout height at reference sizes). Left-align the heading with the shared container. Keep 8 Projects Delivered / Web applications and 5/5 Client Rating. In About use five employer tabs with dates and a soft yellow selected tab with an offset shadow. Reuse the responsive Hero linen layers on every light section (32% weave and 11.5% paper). Preserve the dark sections separately.
+
+### Soft Canvas / Fog glass and motion
+
+Use a neutral glass gradient from #ECECEC at 78% to #D7D7D7 at 72% and back, with a white 72% inner rim. Apply background blur of 28px on desktop and 22px on mobile. Keep the foreground sharp. The contact envelope shares the Download CV fill #FFE8A3 with a shaded inner fold #EEC866. Float decorative illustrations by up to 7px. Use small translation with a 0.93 scale for the cursor and a 1.12 scale on hover for social icons. Keep link hit areas stationary. Respect reduced motion in web implementation.
+
+Use #FFE8A3 for the current navigation destination. The desktop underline is 5px thick and 79% of the label width. On mobile use a 3px rim around the 56 × 44px active pill. Apply the Midnight gradient and a separate 9.5% Linen weave overlay to the torn marquee shape in every animation phase.
+
+### Full-page vertical alignment and marquee marks
+
+Balance visible content within each full-page section using equal top and bottom optical space. Measure the hero between the navigation and the torn marquee edge, and the footer inside the dark panel, excluding the boundary seal. Preserve the section heights. Each of the eleven hero marquee labels is followed by its own #FFD400 logo (42 px desktop and 22 px mobile), including both copies of the loop. Use the bell and gauge for Web Push and Core Web Vitals.
+
+Impact in Numbers uses equal visible space above and below the content, 80 px on desktop and 48 px on mobile. The measured heights exclude navigation.
+
+## Soft Canvas dark
+
+Light remains the default. The separate dark boards are below Light on the same page. [Sections](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=104-27076) · [Full page](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=104-32217) · [Prototypes](https://www.figma.com/design/16tQKMLhpMz4Zkwl1sL1lL/Mohamed-Hamdy-Portfolio-Hero?node-id=104-36619)
+
+Use MH Soft Canvas · Dark variables and the Dark / Soft Canvas About and Projects variants. Keep the same layout, type and animation timings. Under data-theme="dark" use --sc-canvas with normal weave at 8.7% for Home, About, Projects and Contact. Use --sc-panel and --sc-raised with --sc-title and --sc-copy. Preserve Midnight bands, white statistic cards, pastel controls and their original dark ink. Use ivory navigation icons on glass and dark ink on the active mobile button.
+
+### Theme switch
+
+Place the theme control after mail in the upper glass navigation. Keep bottom navigation reserved for sections. Light shows a moon on Sky, dark shows a sun on Butter. Use a 44 px desktop or 40 px mobile hit area. Set the accessible name to Switch to dark mode or Switch to light mode. Preserve scroll position during the 250 ms dissolve and skip motion for reduced-motion users.

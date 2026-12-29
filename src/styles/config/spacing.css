@@ -1,0 +1,17 @@
+/*
+ * Figma "Space/N" is N pixels on a 4px grid, so it maps to Tailwind step N / 4:
+ *
+ *   Space/4  -> 1    Space/20 -> 5     Space/48 -> 12
+ *   Space/8  -> 2    Space/24 -> 6     Space/64 -> 16
+ *   Space/12 -> 3    Space/32 -> 8     Space/80 -> 20
+ *   Space/16 -> 4    Space/40 -> 10    Space/96 -> 24
+ *
+ * Don't add --spacing-16: 16px and the like: that would redefine p-16, which is 64px.
+ */
+@theme {
+  --spacing: 0.25rem;
+
+  /* Side padding of Container: Figma "Layout/Mobile inset", then the handoff value from md up */
+  --spacing-gutter: 24px;
+  --spacing-gutter-wide: 32px;
+}

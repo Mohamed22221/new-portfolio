@@ -1,0 +1,39 @@
+/* Layers of the Figma surfaces "Soft Canvas / Surface / Linen" and "/ Midnight". */
+@theme {
+  --background-image-linen-weave: url("/images/textures/linen-weave.webp");
+  /* The same weave with Figma's exposure and contrast filter baked in */
+  --background-image-linen-weave-midnight: url("/images/textures/linen-weave-midnight.webp");
+  --background-image-crumpled-paper: url("/images/textures/crumpled-paper.webp");
+
+  /* Four soft glows. The radii scale from the 430px frame to the 1920px frame. */
+  --background-image-diffused-light:
+    radial-gradient(
+      circle calc(86px + 14.4vw) at 64% 3%,
+      rgb(249 249 249 / 50%),
+      rgb(249 249 249 / 0%)
+    ),
+    radial-gradient(
+      circle calc(151px + 25.2vw) at 51% 102%,
+      rgb(241 241 241 / 55%),
+      rgb(241 241 241 / 0%)
+    ),
+    radial-gradient(
+      circle calc(140px + 23.4vw) at 96% 56%,
+      rgb(247 247 247 / 48%),
+      rgb(247 247 247 / 0%)
+    ),
+    radial-gradient(
+      circle calc(137px + 22.75vw) at 2% 25%,
+      rgb(243 243 243 / 52%),
+      rgb(243 243 243 / 0%)
+    );
+
+  --background-image-midnight-gradient: linear-gradient(
+    180deg,
+    #040405,
+    #0c0c0d 24%,
+    #121213 39%,
+    #0c0c0d 72%,
+    #040405
+  );
+}

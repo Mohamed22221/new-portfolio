@@ -1,0 +1,46 @@
+/* The font variables are set on <html> by next/font (src/lib/fonts.ts). */
+@theme inline {
+  --font-sans: var(--font-inter), sans-serif;
+  --font-heading: var(--font-space-grotesk), sans-serif;
+}
+
+/*
+ * Figma text styles "Soft Canvas / *". Each text-* utility sets size, line height, tracking
+ * and weight. Pair display, mobile-title, section and card-title with font-heading.
+ */
+@theme {
+  --text-display: 68px;
+  --text-display--line-height: normal;
+  --text-display--letter-spacing: -0.04em;
+  --text-display--font-weight: 700;
+
+  --text-mobile-title: 39px;
+  --text-mobile-title--line-height: normal;
+  --text-mobile-title--letter-spacing: -0.04em;
+  --text-mobile-title--font-weight: 700;
+
+  --text-section: 43px;
+  --text-section--line-height: normal;
+  --text-section--letter-spacing: -0.04em;
+  --text-section--font-weight: 700;
+
+  --text-card-title: 28px;
+  --text-card-title--line-height: normal;
+  --text-card-title--letter-spacing: -0.01em;
+  --text-card-title--font-weight: 700;
+
+  --text-body: 20px;
+  --text-body--line-height: normal;
+  --text-body--letter-spacing: -0.01em;
+  --text-body--font-weight: 400;
+
+  --text-action: 16px;
+  --text-action--line-height: normal;
+  --text-action--letter-spacing: -0.01em;
+  --text-action--font-weight: 600;
+
+  --text-label: 13px;
+  --text-label--line-height: normal;
+  --text-label--letter-spacing: -0.01em;
+  --text-label--font-weight: 600;
+}

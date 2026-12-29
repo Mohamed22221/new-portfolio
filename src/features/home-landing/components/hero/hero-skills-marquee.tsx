@@ -1,8 +1,8 @@
 import type { ComponentProps } from "react";
 
 import { Surface } from "@/components/layout/surface";
+import { MarqueeViewport } from "@/components/ui/marquee-viewport";
 import { heroSkills } from "@/features/home-landing/components/hero/hero-content";
-import { HeroMarqueeViewport } from "@/features/home-landing/components/hero/hero-marquee-viewport";
 import { cn } from "@/lib/utils/cn";
 
 /** Built once, so both groups share one copy in the data React sends to the browser. */
@@ -44,7 +44,10 @@ export function HeroSkillsMarquee() {
         className="absolute inset-x-0 bottom-0 -z-10 h-1 bg-torn-edge-bottom bg-position-[0_0] bg-repeat-x"
       />
 
-      <HeroMarqueeViewport>
+      <MarqueeViewport
+        label="Skills banner. Arrow keys move it, Space stops or restarts it."
+        className="min-h-15 items-center pl-3 focus-visible:-outline-offset-6 focus-visible:outline-signal motion-reduce:py-3 lg:min-h-18 lg:pl-8.25"
+      >
         <div className="flex w-max font-marquee text-[25px] leading-normal whitespace-nowrap text-paper [--marquee-duration:28s] motion-safe:animate-marquee motion-reduce:w-full lg:text-[34px] motion-reduce:lg:text-[25px]">
           <SkillGroup
             aria-label="Skills"
@@ -56,7 +59,7 @@ export function HeroSkillsMarquee() {
             {skills}
           </SkillGroup>
         </div>
-      </HeroMarqueeViewport>
+      </MarqueeViewport>
     </div>
   );
 }

@@ -39,3 +39,11 @@
     #040405
   );
 }
+
+/* The faint light in the corners of a project card. The project sets both colors. */
+@theme inline {
+  --background-image-project-glow:
+    radial-gradient(circle at 0% 72%, --alpha(var(--project-glow) / 12%), transparent 34%),
+    radial-gradient(ellipse 55% 45% at 34% 108%, --alpha(var(--project-glow) / 28%), transparent),
+    radial-gradient(circle at 104% 88%, --alpha(var(--project-glow-alt) / 19%), transparent 30%);
+}

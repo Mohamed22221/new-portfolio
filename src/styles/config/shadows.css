@@ -3,7 +3,6 @@
   --shadow-offset-sm: 4px 4px 0 0 #18191a;
   --shadow-offset: 8px 8px 0 0 #18191a;
 
-  /* Glass navigation bars, and the butter marker of the current item */
-  --shadow-glass: 0 5px 16px -3px rgb(15 15 18 / 13%);
+  /* The butter underline of the current item in the top bar */
   --shadow-marker: 0 1px 1.6px rgb(64 41 5 / 24%);
 }

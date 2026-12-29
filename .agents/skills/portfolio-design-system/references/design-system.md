@@ -72,9 +72,10 @@ These decisions replace the Figma hero where they differ. Figma still shows the 
 - On page load the greeting, name, role and description start blurred and sharpen in order: the heading letter by letter, the description word by word. The portrait pops in after the greeting. It plays once.
 - Card icons move only on hover. The skills band slows to a stop on hover instead of stopping at once.
 - The skills band pauses on hover, moves by drag, swipe, trackpad or arrow keys, and stops or restarts on click, tap or Space. It has no pause button.
+- The top bar and the mobile dock are solid Ivory with an ink outline and a 3 px offset shadow, instead of gray glass, so they look the same over light and dark sections. In dark they use the raised surface and its line. The dock's current item is a Butter pill with an ink outline.
 - The top bar sits 16 px from the top on wide screens and 10 px on narrow screens.
 - The hero is as tall as its content on every screen. It never fills the viewport, and the skills band closes it.
-- The theme toggle plays a short, quiet switch sound.
+- The theme toggle plays one short, muted note, like a fingertip on wood. No quick clicks, ringing bells or gliding tones.
 - On wide screens the three hero cards are horizontal, like the mobile ones, and about 106 px high instead of 212 px, so the skills band shows on laptop screens.
 - Phones show two cards, without Get in touch. Portrait tablets show all three stacked at full width, with larger type and cards that grow with the screen height. Landscape tablets show three in a row. Tablets keep the mobile top bar and dock below 1024 px.
 - The Express icon comes from Devicon (MIT), because the design has none.
@@ -96,3 +97,18 @@ These decisions replace the Figma sections where they differ. Figma still shows 
 - Impact cards count their number out in small marks: five bars, the country codes SA, DE, TR and KW, eight tiles and five stars. The numbers roll up from 0 once, when the section first scrolls into view.
 - In the dark theme the impact cards use the same dark surface and border as the About cards, with the pastel shadows, tiles and marks unchanged.
 - Under a mouse, or for a moment after a tap, an impact card lifts, its shadow grows, it fills with its own pastel and its icon moves. Reduced motion keeps only the color.
+
+## Approved Projects, Skills, Contact and footer changes in code
+
+These decisions replace the Figma sections where they differ. Figma still shows the earlier version.
+
+- Projects opens on Slides, an endless carousel. In the Cards view the whole card is one link that opens the live site in a new tab. View More stays hidden until there are project pages.
+- Each project's technologies move in a strip that works like the hero's skills band: it stops on hover, moves by drag, swipe, trackpad or arrow keys, and never turns the slide. Every moving band uses `MarqueeViewport`.
+- The skills wall has six columns that move without end: the first up, the second down, the third up, and so on. From 1280 px wide it is as wide and as tall as the whole left side, from the title to See projects. Hovering stops it and shows the name of a skill.
+- Skills is at most about 90% as tall as a laptop screen (85% at 1366 × 768, 74% at 1440 × 900), from its content alone.
+- The backend card says Node.js / Express and MongoDB are in use, and PostgreSQL, NestJS and DevOps are next. Its goal is Go deeper on the backend, because the hero already says Full-Stack Engineer.
+- The envelope and the footer say full-stack instead of frontend.
+- The letter slides out of the envelope once, when Contact first scrolls into view, and rises a little on hover.
+- The contact form sends through the mailbox in `.env.example`. If it can't send, it keeps the message and offers the visitor's own email app.
+- The seal on the edge of the footer turns slowly around its envelope.
+- Links to sections use `SectionLink`, because a Next.js link does nothing when the address already ends in that section.

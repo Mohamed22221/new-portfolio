@@ -21,6 +21,4 @@
 
   /* Soft Canvas roles that shadcn/ui has no name for */
   --color-copy: var(--copy);
-  --background-image-glass: var(--glass);
-  --color-glass-border: var(--glass-border);
 }

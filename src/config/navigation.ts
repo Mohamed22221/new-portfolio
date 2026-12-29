@@ -27,5 +27,5 @@ export const homeNavItems: readonly NavItem[] = [
   { label: "About", href: "/#about", icon: AboutIcon, sections: ["about", "impact"] },
   { label: "Projects", href: "/#projects", icon: ProjectsIcon, sections: ["projects"] },
   { label: "Skills", href: "/#skills", icon: SkillsIcon, sections: ["skills"] },
-  { label: "Contact", href: "/#contact", icon: ContactIcon, sections: ["contact"] },
+  { label: "Contact", href: "/#contact", icon: ContactIcon, sections: ["contact", "footer"] },
 ];

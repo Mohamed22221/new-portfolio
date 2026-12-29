@@ -9,7 +9,7 @@ Use [the project design system](references/design-system.md) as the shared speci
 
 ## Portfolio Landing 2 · Soft Canvas
 
-Use the approved Soft Canvas system in [the shared reference](references/design-system.md). Preserve the existing white weave, Midnight texture, pastel stickers and neutral frosted glass. Orbit is archived on the Drafts page. Keep its shared dependencies intact and work on the approved design by default.
+Use the approved Soft Canvas system in [the shared reference](references/design-system.md). Preserve the existing white weave, Midnight texture, pastel stickers and solid Ivory navigation bars. Orbit is archived on the Drafts page. Keep its shared dependencies intact and work on the approved design by default.
 
 ## Landing layout
 

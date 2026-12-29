@@ -6,7 +6,7 @@ export const cn = createCn({
   extend: {
     theme: {
       radius: ["card", "pill"],
-      shadow: ["offset", "offset-sm", "glass", "marker"],
+      shadow: ["offset", "offset-sm", "marker"],
       text: [
         "display",
         "mobile-title",

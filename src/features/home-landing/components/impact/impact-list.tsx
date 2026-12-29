@@ -2,41 +2,18 @@
 
 import { type PointerEvent, type ReactNode, useEffect, useRef } from "react";
 
+import { useEntrance } from "@/hooks/use-entrance";
+
 /** How long a tapped card stays raised. */
 const RAISED_MS = 1400;
 
-/**
- * The metrics list. `data-entrance` plays the cards' entrance once, the first time the list scrolls
- * into view: `waiting` holds the first frame and `playing` runs it. Without the attribute the cards
- * show their final state, which is also what a visitor gets without JavaScript.
- */
+/** The metrics list. Its cards play their entrance the first time it scrolls into view. */
 export function ImpactList({ children }: { children: ReactNode }) {
   const list = useRef<HTMLDListElement>(null);
   const lowerTimer = useRef<number>(undefined);
 
-  useEffect(() => {
-    const element = list.current;
-    if (!element || element.dataset.entrance) return;
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) {
-          element.dataset.entrance = "waiting";
-          return;
-        }
-        // A list that is already on screen when the page loads stays as it is.
-        if (element.dataset.entrance) element.dataset.entrance = "playing";
-        observer.disconnect();
-      },
-      { threshold: 0.3 },
-    );
-    observer.observe(element);
-
-    return () => {
-      observer.disconnect();
-      window.clearTimeout(lowerTimer.current);
-    };
-  }, []);
+  useEntrance(list);
+  useEffect(() => () => window.clearTimeout(lowerTimer.current), []);
 
   /** Touch screens have no hover, so a tap raises the card for a moment. A scroll never gets here. */
   function raiseTapped(event: PointerEvent<HTMLDListElement>) {

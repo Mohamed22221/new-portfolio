@@ -32,9 +32,6 @@
   --color-line: #626365;
   --color-silver: #bdbec0;
 
-  /* Current item in the mobile dock: white at 67% over its own shadow, as Figma renders it */
-  --color-marker-fill: rgb(235 232 229 / 75%);
-
   /* MH monogram */
   --color-brand-navy: #15263d;
   --color-brand-blue: #4f7fb8;

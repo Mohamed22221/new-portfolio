@@ -14,15 +14,6 @@
   --muted: var(--color-mist);
   --muted-foreground: var(--color-body-ink);
   --copy: var(--color-body-ink);
-  /* Figma stretches the gradient with the bar, so its angle depends on the bar's proportions */
-  --glass-angle: 146deg;
-  --glass: linear-gradient(
-    var(--glass-angle),
-    --alpha(var(--color-mist) / 78%),
-    --alpha(var(--color-fog) / 72%),
-    --alpha(var(--color-mist) / 78%)
-  );
-  --glass-border: --alpha(var(--color-paper) / 72%);
   --accent: var(--color-mint);
   --accent-foreground: var(--color-ink);
   /* Not in the Soft Canvas tokens: placeholder until an error color is designed. */
@@ -43,20 +34,7 @@
   --muted: var(--color-raised);
   --muted-foreground: var(--color-silver);
   --copy: var(--color-fog);
-  --glass: linear-gradient(
-    var(--glass-angle),
-    --alpha(var(--color-body-ink) / 88%),
-    --alpha(var(--color-panel) / 88%),
-    --alpha(var(--color-body-ink) / 88%)
-  );
-  --glass-border: var(--color-fog);
   --border: var(--color-line);
   --input: var(--color-line);
   --ring: var(--color-ivory);
-}
-
-@media (width >= 64rem) {
-  :root {
-    --glass-angle: 166.6deg;
-  }
 }

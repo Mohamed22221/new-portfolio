@@ -29,6 +29,10 @@ Use the resting state of the icon. Nodes named `Motion / …` also contain a `Po
 
 Name the file in kebab-case with an `-icon.tsx` suffix, such as `next-js-icon.tsx`. Export a named function with the matching name, `NextJsIcon`, and add it to the folder's `index.ts`.
 
+### Full-color technology marks
+
+The projects' technology strips and the skills wall show 42 full-color marks, several times each. Inline, they would weigh more than the rest of the page, so they are the one exception to component icons: files in `public/images/skills`, drawn by `TechnologyMark` next to a visible or screen-reader name. To add one, save the unchanged Figma mark as `<name>.svg` and add its name to `src/constants/technologies.ts`.
+
 ## 4. Write the component
 
 Render `IconBase`, which applies `size`, `label`, `className`, and the accessibility defaults. Keep the `viewBox` and path data from the source unchanged.

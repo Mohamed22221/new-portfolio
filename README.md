@@ -12,6 +12,10 @@ Project rules are in [AGENTS.md](AGENTS.md).
 
 Add a shadcn/ui component with `npx shadcn add <name>`, then adapt it to [AGENTS.md](AGENTS.md): import `cn` from `@/lib/utils/cn`, replace Radix UI with native elements, replace its icons with ours, remove `data-slot`, and uninstall any Radix UI or icon package it added.
 
+## Contact form
+
+The form sends its messages by email. Copy `.env.example` to `.env.local` and fill in the mailbox, and set the same variables on the host. Without them the form offers the visitor's own email app instead.
+
 ## Structure
 
 ```text

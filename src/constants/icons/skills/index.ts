@@ -1,11 +1,16 @@
 export { CoreWebVitalsIcon } from "./core-web-vitals-icon";
+export { DevopsIcon } from "./devops-icon";
 export { ExpressIcon } from "./express-icon";
 export { JavascriptIcon } from "./javascript-icon";
+export { MongodbIcon } from "./mongodb-icon";
+export { NestjsIcon } from "./nestjs-icon";
 export { NextJsIcon } from "./next-js-icon";
 export { NodeJsIcon } from "./node-js-icon";
+export { PostgresqlIcon } from "./postgresql-icon";
 export { ReactIcon } from "./react-icon";
 export { SocketIoIcon } from "./socket-io-icon";
 export { TanstackQueryIcon } from "./tanstack-query-icon";
 export { TanstackStartIcon } from "./tanstack-start-icon";
+export { TechnologyMark } from "./technology-mark";
 export { TypescriptIcon } from "./typescript-icon";
 export { WebPushIcon } from "./web-push-icon";

@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Mohamed Hamdy",
-  role: "Senior Frontend Engineer",
+  role: "Senior Full-Stack Engineer",
   links: {
     github: "https://github.com/Mohamed22221",
     linkedin: "https://www.linkedin.com/in/mohamed-al-asfar-94b992219/",

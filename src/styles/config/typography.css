@@ -2,6 +2,8 @@
 @theme inline {
   --font-sans: var(--font-inter), sans-serif;
   --font-heading: var(--font-space-grotesk), sans-serif;
+  /* Condensed capitals of the hero marquee */
+  --font-marquee: var(--font-anton), sans-serif;
 }
 
 /*
@@ -18,6 +20,20 @@
   --text-mobile-title--line-height: normal;
   --text-mobile-title--letter-spacing: -0.04em;
   --text-mobile-title--font-weight: 700;
+
+  /*
+   * Hero lines on wide screens: 69px and 78px in the 1440px layout. They shrink with the
+   * viewport, so the artwork beside them and the marquee below them keep their room.
+   */
+  --text-hero-greeting: clamp(2.75rem, min(4.8vw, 7.6dvh), 4.3125rem);
+  --text-hero-greeting--line-height: 1.2;
+  --text-hero-greeting--letter-spacing: -0.05em;
+  --text-hero-greeting--font-weight: 500;
+
+  --text-hero-role: clamp(3.125rem, min(5.42vw, 8.6dvh), 4.875rem);
+  --text-hero-role--line-height: 1.18;
+  --text-hero-role--letter-spacing: -0.05em;
+  --text-hero-role--font-weight: 700;
 
   --text-section: 43px;
   --text-section--line-height: normal;

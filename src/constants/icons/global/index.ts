@@ -1,8 +1,15 @@
 export { AboutIcon } from "./about-icon";
+export { ArrowRightIcon } from "./arrow-right-icon";
+export { BrowserWindowIcon } from "./browser-window-icon";
+export { CodeEditorIcon } from "./code-editor-icon";
 export { ContactIcon } from "./contact-icon";
+export { CursorIcon } from "./cursor-icon";
 export { HomeIcon } from "./home-icon";
 export { MonogramIcon } from "./monogram-icon";
 export { MoonIcon } from "./moon-icon";
+export { MotionLinesIcon } from "./motion-lines-icon";
+export { NotepadIcon } from "./notepad-icon";
+export { OpenEnvelopeIcon } from "./open-envelope-icon";
 export { ProjectsIcon } from "./projects-icon";
 export { SkillsIcon } from "./skills-icon";
 export { SunIcon } from "./sun-icon";

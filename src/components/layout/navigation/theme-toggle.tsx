@@ -4,13 +4,17 @@ import { useTheme } from "next-themes";
 import { flushSync } from "react-dom";
 
 import { MoonIcon, SunIcon } from "@/constants/icons/global";
+import { playThemeSound } from "@/lib/utils/play-theme-sound";
 
 export function ThemeToggle() {
   const { resolvedTheme, setTheme } = useTheme();
 
   function toggleTheme() {
-    const applyTheme = () => setTheme(resolvedTheme === "dark" ? "light" : "dark");
+    const nextTheme = resolvedTheme === "dark" ? "light" : "dark";
+    const applyTheme = () => setTheme(nextTheme);
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    playThemeSound(nextTheme);
 
     if (reduceMotion || !("startViewTransition" in document)) {
       applyTheme();

@@ -1,9 +1,11 @@
 /* Layers of the Figma surfaces "Soft Canvas / Surface / Linen" and "/ Midnight". */
 @theme {
-  --background-image-linen-weave: url("/images/textures/linen-weave.webp");
-  /* The same weave with Figma's exposure and contrast filter baked in */
-  --background-image-linen-weave-midnight: url("/images/textures/linen-weave-midnight.webp");
-  --background-image-crumpled-paper: url("/images/textures/crumpled-paper.webp");
+  --background-image-linen-weave: url("/images/textures/linen-weave.avif");
+  --background-image-crumpled-paper: url("/images/textures/crumpled-paper.avif");
+
+  /* Torn paper edges of the hero marquee. Each tile repeats every 1920px. */
+  --background-image-torn-edge-top: url("/images/hero/torn-edge-top.svg");
+  --background-image-torn-edge-bottom: url("/images/hero/torn-edge-bottom.svg");
 
   /* Four soft glows. The radii scale from the 430px frame to the 1920px frame. */
   --background-image-diffused-light:

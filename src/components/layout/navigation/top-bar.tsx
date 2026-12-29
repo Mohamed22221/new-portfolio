@@ -12,7 +12,7 @@ import { MonogramIcon } from "@/constants/icons/global";
 
 export function TopBar({ items }: { items: readonly NavItem[] }) {
   return (
-    <header className="pointer-events-none fixed inset-x-0 top-4.75 z-50 lg:top-8">
+    <header className="pointer-events-none fixed inset-x-0 top-2.5 z-50 lg:top-4">
       <Container size="narrow">
         <GlassBar className="h-15 justify-between pr-2.5 pl-3 text-foreground min-[26rem]:pl-3.5 lg:grid lg:h-19.5 lg:grid-cols-[1fr_auto_1fr] lg:pr-6 lg:pl-6">
           <Link

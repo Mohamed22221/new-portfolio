@@ -29,7 +29,8 @@ export function Surface({ variant, className }: SurfaceProps) {
       )}
     >
       {variant === "midnight" ? (
-        <div className="absolute inset-0 bg-linen-weave-midnight bg-size-[573.44px] opacity-[0.095]" />
+        // The filter reproduces Figma's exposure and contrast on the shared weave.
+        <div className="absolute inset-0 bg-linen-weave bg-size-[573.44px] opacity-[0.095] brightness-[0.566] contrast-[2.861]" />
       ) : (
         <>
           {!isSoft && <div className="absolute inset-0 bg-diffused-light dark:opacity-[0.014]" />}

@@ -29,6 +29,9 @@
   --color-brand-navy: #15263d;
   --color-brand-blue: #4f7fb8;
 
+  /* Technology marks in the hero marquee */
+  --color-signal: #ffd400;
+
   /* Text on the Midnight surface: the same in both themes */
   --color-midnight-title: #fefeff;
   --color-midnight-copy: #d4d4d5;

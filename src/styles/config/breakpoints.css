@@ -1,8 +1,13 @@
 @theme {
   /* Tailwind's default sm-2xl breakpoints apply; 3xl is the 1920px design frame. */
+  /* 704px, so it includes the iPad mini in portrait (744px). */
+  --breakpoint-tablet: 44rem;
   --breakpoint-3xl: 1920px;
 
   /* Widths used by the Container component: page content, and the navigation and footer */
   --container-content: 1440px;
   --container-narrow: 1308px;
 }
+
+/* Tall tablet screens, including the 1024px iPad Pro. It wins over the plain breakpoints. */
+@custom-variant tablet-portrait (@media (width >= 44rem) and (orientation: portrait));

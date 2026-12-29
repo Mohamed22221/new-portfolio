@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { siteConfig } from "@/config/site";
-import { inter, spaceGrotesk } from "@/lib/fonts";
+import { anton, inter, spaceGrotesk } from "@/lib/fonts";
 
 import "./globals.css";
 
@@ -18,7 +18,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       suppressHydrationWarning
       data-scroll-behavior="smooth"
-      className={`${inter.variable} ${spaceGrotesk.variable} scroll-smooth motion-reduce:scroll-auto`}
+      className={`${inter.variable} ${spaceGrotesk.variable} ${anton.variable} scroll-smooth motion-reduce:scroll-auto`}
     >
       <body className="antialiased">
         <ThemeProvider>{children}</ThemeProvider>

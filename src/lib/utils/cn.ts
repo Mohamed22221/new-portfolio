@@ -7,7 +7,17 @@ export const cn = createCn({
     theme: {
       radius: ["card", "pill"],
       shadow: ["offset", "offset-sm", "glass", "marker"],
-      text: ["display", "mobile-title", "section", "card-title", "body", "action", "label"],
+      text: [
+        "display",
+        "mobile-title",
+        "hero-greeting",
+        "hero-role",
+        "section",
+        "card-title",
+        "body",
+        "action",
+        "label",
+      ],
     },
   },
 });

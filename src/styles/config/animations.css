@@ -1,3 +1,181 @@
-/* Shared motion tokens (--animate-*) and their @keyframes go in this @theme block. */
-@theme {
+/*
+ * Shared motion tokens and their keyframes. `inline` lets an element tune an animation with the
+ * --float-*, --enter-* and --marquee-* variables. Always use them behind `motion-safe:`.
+ */
+@theme inline {
+  /* One-time entrances. Set --enter-delay to play them in order. */
+  /* Sharpens blurred text. Pieces with a rising reveal-step-* start one after another. */
+  --animate-focus: focus var(--focus-duration, 0.65s) cubic-bezier(0.45, 0, 0.4, 1)
+    calc(var(--enter-delay, 0s) + var(--reveal-step, 0) * 40ms) backwards;
+  /* Pops in with a slight overshoot */
+  --animate-pop: pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) var(--enter-delay, 0s) backwards;
+
+  @keyframes focus {
+    from {
+      opacity: 0.6;
+      filter: blur(0.25em);
+    }
+  }
+
+  @keyframes pop {
+    from {
+      opacity: 0;
+      transform: scale(0.3) rotate(-25deg);
+    }
+  }
+
+  /*
+   * Float and press pack 20 swings into one long iteration. React listens for the event that ends
+   * each iteration, and short iterations would wake the main thread many times a second.
+   */
+  /* A gentle rise. The travel is a share of the element's own height. */
+  --animate-float: float calc(var(--float-duration, 1.33s) * 20) cubic-bezier(0.65, 0, 0.35, 1)
+    infinite;
+  /* A small press toward the top left, for the cursor */
+  --animate-press: press 12.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+  /* Moves a track of two identical groups by exactly one group */
+  --animate-marquee: marquee var(--marquee-duration, 35s) linear infinite;
+
+  /* Each rolls a column of labels and a copy of the first, holding on every one */
+  --animate-word-reel: word-reel 10s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+  --animate-skill-reel: skill-reel 12s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+  --animate-role-reel: role-reel 7s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+
+  /* Two labels */
+  @keyframes role-reel {
+    0%,
+    42% {
+      transform: translateY(0);
+    }
+    50%,
+    92% {
+      transform: translateY(-33.3333%);
+    }
+    100% {
+      transform: translateY(-66.6667%);
+    }
+  }
+
+  /* Six labels */
+  @keyframes skill-reel {
+    0%,
+    16.67% {
+      transform: translateY(0);
+    }
+    20.67%,
+    33.33% {
+      transform: translateY(-14.2857%);
+    }
+    37.33%,
+    50% {
+      transform: translateY(-28.5714%);
+    }
+    54%,
+    66.67% {
+      transform: translateY(-42.8571%);
+    }
+    70.67%,
+    83.33% {
+      transform: translateY(-57.1429%);
+    }
+    87.33%,
+    96% {
+      transform: translateY(-71.4286%);
+    }
+    100% {
+      transform: translateY(-85.7143%);
+    }
+  }
+
+  /* Four labels */
+  @keyframes word-reel {
+    0%,
+    20% {
+      transform: translateY(0);
+    }
+    25%,
+    45% {
+      transform: translateY(-20%);
+    }
+    50%,
+    70% {
+      transform: translateY(-40%);
+    }
+    75%,
+    95% {
+      transform: translateY(-60%);
+    }
+    100% {
+      transform: translateY(-80%);
+    }
+  }
+
+  @keyframes float {
+    0%,
+    10%,
+    20%,
+    30%,
+    40%,
+    50%,
+    60%,
+    70%,
+    80%,
+    90%,
+    100% {
+      transform: translateY(0);
+    }
+    5%,
+    15%,
+    25%,
+    35%,
+    45%,
+    55%,
+    65%,
+    75%,
+    85%,
+    95% {
+      transform: translateY(var(--float-travel, -8.5%));
+    }
+  }
+
+  @keyframes press {
+    0%,
+    10%,
+    20%,
+    30%,
+    40%,
+    50%,
+    60%,
+    70%,
+    80%,
+    90%,
+    100% {
+      transform: none;
+    }
+    5%,
+    15%,
+    25%,
+    35%,
+    45%,
+    55%,
+    65%,
+    75%,
+    85%,
+    95% {
+      transform: translate(7%, -1%) scale(0.93);
+    }
+  }
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
 }
+
+/* The position of a piece in a staggered entrance. Class names are built from an index, so they are
+   listed here for Tailwind to find. */
+@utility reveal-step-* {
+  --reveal-step: --value(integer);
+}
+@source inline("reveal-step-{0..40}");

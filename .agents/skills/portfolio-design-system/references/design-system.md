@@ -61,3 +61,21 @@ Use MH Soft Canvas · Dark variables and the Dark / Soft Canvas About and Projec
 ### Theme switch
 
 Place the theme control after mail in the upper glass navigation. Keep bottom navigation reserved for sections. Light shows a moon on Sky, dark shows a sun on Butter. Use a 44 px desktop or 40 px mobile hit area. Set the accessible name to Switch to dark mode or Switch to light mode. Preserve scroll position during the 250 ms dissolve and skip motion for reduced-motion users.
+
+## Approved hero changes in code · 2026-12-29
+
+These decisions replace the Figma hero where they differ. Figma still shows the earlier version.
+
+- The role is Senior Full-Stack Engineer. Its middle word rolls between Full-Stack and Frontend in #FFD400, with an ink outline in Light for contrast.
+- The description names React, Next.js, TypeScript, Node.js and Mongoose.
+- The Web Development sticker rolls through Web Development, Frontend, Full-Stack and Real-time Apps. The Coding sticker is now a skills sticker with React, Next.js, TypeScript, JavaScript, Node.js and Express. Both keep their original size.
+- On page load the greeting, name, role and description start blurred and sharpen in order: the heading letter by letter, the description word by word. The portrait pops in after the greeting. It plays once.
+- Card icons move only on hover. The skills band slows to a stop on hover instead of stopping at once.
+- The skills band pauses on hover, moves by drag, swipe, trackpad or arrow keys, and stops or restarts on click, tap or Space. It has no pause button.
+- The top bar sits 16 px from the top on wide screens and 10 px on narrow screens.
+- Above 2200 px wide, the hero uses 70% of the viewport height.
+- The theme toggle plays a short, quiet switch sound.
+- On wide screens the three hero cards are horizontal, like the mobile ones, and about 106 px high instead of 212 px, so the skills band shows on laptop screens.
+- Phones show two cards, without Get in touch. Portrait tablets show all three stacked at full width, with larger type and cards that grow with the screen height, so the hero fills it. Landscape tablets show three in a row. Tablets keep the mobile top bar and dock below 1024 px.
+- The Express icon comes from Devicon (MIT), because the design has none.
+- On wide screens the skills band is 72 px high with 34 px type, instead of 100 px and 49 px.

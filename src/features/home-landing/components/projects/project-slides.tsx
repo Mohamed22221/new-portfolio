@@ -13,6 +13,9 @@ export function formatNumber(index: number) {
   return String(index + 1).padStart(2, "0");
 }
 
+/** The share of a slide that a drag must cover to turn it, however slow it is. */
+const TURN_DISTANCE = 0.15;
+
 const arrowClassName =
   "size-11 cursor-pointer rounded-full border-[1.4px] border-ink text-ink hover:text-ink lg:size-12 dark:hover:text-ink";
 
@@ -34,9 +37,23 @@ export function ProjectSlides() {
       setSelected(carousel.selectedScrollSnap());
       setHasMoved(true);
     };
-    carousel.on("select", update);
+    // Embla wants a quick flick or half a slide, which is a long way on a wide screen.
+    let from = 0;
+    const startDrag = () => {
+      from = carousel.selectedScrollSnap();
+    };
+    const endDrag = () => {
+      if (carousel.selectedScrollSnap() !== from) return;
+      const moved = carousel.scrollProgress() - carousel.scrollSnapList()[from];
+      // The loop goes from 1 back to 0, so the short way around is the real one.
+      const slides = (moved - Math.round(moved)) * projects.length;
+      if (slides > TURN_DISTANCE) carousel.scrollNext();
+      else if (slides < -TURN_DISTANCE) carousel.scrollPrev();
+    };
+
+    carousel.on("select", update).on("pointerDown", startDrag).on("pointerUp", endDrag);
     return () => {
-      carousel.off("select", update);
+      carousel.off("select", update).off("pointerDown", startDrag).off("pointerUp", endDrag);
     };
   }, [carousel]);
 

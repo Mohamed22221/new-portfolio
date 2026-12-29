@@ -8,7 +8,8 @@ import { SkillsSection } from "@/features/home-landing/components/skills/skills-
 /** The landing page, with its sections in the design's order. */
 export function HomeLanding() {
   return (
-    <main>
+    // Room for the taller top bar on a phone whose notch reaches into the page
+    <main className="pt-[env(safe-area-inset-top)] lg:pt-0">
       <HeroSection />
       <AboutSection />
       <ImpactSection />

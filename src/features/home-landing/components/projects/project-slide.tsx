@@ -80,7 +80,17 @@ export function ProjectSlide({ project, number }: ProjectSlideProps) {
         />
       </div>
 
-      <div className="relative max-lg:order-1">
+      {/* The same destination as Visit site, so the keyboard doesn't stop at it twice. The carousel
+          cancels the click that ends a drag. */}
+      <a
+        href={project.url}
+        target="_blank"
+        rel="noreferrer"
+        tabIndex={-1}
+        draggable={false}
+        aria-label={`Visit site of ${name} (opens in a new tab)`}
+        className="relative block cursor-pointer transition-transform duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] outline-none motion-safe:hover:-translate-y-1 motion-reduce:transition-none max-lg:order-1"
+      >
         <ProjectPoster project={project} layout="slide" />
         <span
           aria-hidden="true"
@@ -89,7 +99,7 @@ export function ProjectSlide({ project, number }: ProjectSlideProps) {
             project.accentClassName,
           )}
         />
-      </div>
+      </a>
     </article>
   );
 }

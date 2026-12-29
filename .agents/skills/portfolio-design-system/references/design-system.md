@@ -102,7 +102,7 @@ These decisions replace the Figma sections where they differ. Figma still shows 
 
 These decisions replace the Figma sections where they differ. Figma still shows the earlier version.
 
-- Projects opens on Slides, an endless carousel. In the Cards view the whole card is one link that opens the live site in a new tab. View More stays hidden until there are project pages.
+- Projects opens on Slides, an endless carousel. In the Cards view the whole card is one link that opens the live site in a new tab. On a slide the picture opens the live site too, and a drag that starts on it still turns the slide. View More stays hidden until there are project pages.
 - Each project's technologies move in a strip that works like the hero's skills band: it stops on hover, moves by drag, swipe, trackpad or arrow keys, and never turns the slide. Every moving band uses `MarqueeViewport`.
 - The skills wall has six columns that move without end: the first up, the second down, the third up, and so on. From 1280 px wide it is as wide and as tall as the whole left side, from the title to See projects. Hovering stops it and shows the name of a skill.
 - Skills is at most about 90% as tall as a laptop screen (85% at 1366 × 768, 74% at 1440 × 900), from its content alone.
@@ -121,3 +121,11 @@ These decisions replace the Figma sections where they differ. Figma still shows 
 - After the zoom, labels stay near 11 px on wide screens and 10 px on phones, and form fields stay at 16 px on phones and tablets so iOS doesn't zoom the page.
 - The page ends on the same linen as Contact. The footer is only the dark panel, and its seal overlaps the end of Contact.
 - The envelope is a third larger than the scale alone would make it.
+
+## Home screen app
+
+- The site installs as an app from `src/app/manifest.ts`, with the name Mohamed Hamdy. It opens without the browser's bars.
+- The app icon is the MH mark in its light colors on Butter. Files are in `public/icons`, with `src/app/apple-icon.png` for iOS. The maskable ones leave more room around the mark, because Android cuts them to its own shape.
+- The phone's status bar takes the color of the top bar in both themes (`themeColors` in `src/config/site.ts`, kept in step by `ThemeColor`).
+- The bars and `Container` stay clear of notches with `safe-area-inset-*`.
+- It needs a connection. There is no service worker.

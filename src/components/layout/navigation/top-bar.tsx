@@ -16,7 +16,7 @@ export function TopBar({ items }: { items: readonly NavItem[] }) {
       <div className="lg:mx-auto lg:max-w-[calc((var(--container-content)*var(--content-zoom)+2*var(--spacing-gutter-wide))/var(--zoom))] lg:zoom-bar lg:px-[calc(var(--spacing-gutter-wide)/var(--zoom))]">
         <FloatingBar
           edge="top"
-          className="h-15 justify-between px-4 text-foreground md:px-gutter-wide lg:grid lg:h-17 lg:grid-cols-[1fr_auto_1fr] lg:px-5"
+          className="h-[calc(3.75rem+env(safe-area-inset-top))] justify-between px-[max(1rem,env(safe-area-inset-left),env(safe-area-inset-right))] pt-[env(safe-area-inset-top)] text-foreground md:px-[max(var(--spacing-gutter-wide),env(safe-area-inset-left),env(safe-area-inset-right))] lg:grid lg:h-17 lg:grid-cols-[1fr_auto_1fr] lg:px-5 lg:pt-0"
         >
           <SectionLink
             href="/#home"

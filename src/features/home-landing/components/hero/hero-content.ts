@@ -15,19 +15,21 @@ import type { IconComponent } from "@/constants/icons/types";
 
 export const heroIntro = {
   greeting: "Hello!",
-  /** Small screens show only this part of the name. Screen readers always get all of it. */
-  firstName: "Mohamed",
   /** The role in the site config, split so its middle word can roll. */
   role: {
     level: "Senior",
     focuses: [{ label: "Full-Stack" }, { label: "Frontend" }],
     title: "Engineer.",
   },
-  description:
-    "For 5+ years, I’ve built fast, real-time web apps with React, Next.js, TypeScript, Node.js and Mongoose.",
-  /** Added on wide screens. */
+  /** The description, split so the years stand out in bold. */
+  description: {
+    start: "For",
+    years: "5+ years,",
+    end: "I’ve helped businesses build and scale digital products with React, Next.js, TypeScript and Express.js.",
+  },
+  /** The second sentence. It gets its own line on wide screens. */
   descriptionExtra:
-    "From live auctions to mentor booking, I make complex interactions feel simple.",
+    "I’ve built 8+ applications with teams in Germany, Türkiye, Saudi Arabia and Kuwait.",
 } as const;
 
 export interface HeroAction {

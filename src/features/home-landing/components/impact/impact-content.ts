@@ -1,3 +1,4 @@
+import { siteConfig } from "@/config/site";
 import { CodeIcon, GlobeIcon, ProjectsIcon, StarIcon } from "@/constants/icons/global";
 import type { IconComponent } from "@/constants/icons/types";
 
@@ -10,6 +11,8 @@ export interface ImpactMetric {
   value: string;
   label: string;
   description: string;
+  /** Makes the whole card a link that opens in a new tab. */
+  href?: string;
   icon: IconComponent;
   tally: ImpactTally;
   /** Tailwind classes for the card's offset shadow and its fill while raised. */
@@ -42,7 +45,7 @@ export const impactMetrics: readonly ImpactMetric[] = [
       countries: [
         { code: "SA", name: "Saudi Arabia" },
         { code: "DE", name: "Germany" },
-        { code: "TR", name: "Turkey" },
+        { code: "TR", name: "Türkiye" },
         { code: "KW", name: "Kuwait" },
       ],
     },
@@ -66,6 +69,7 @@ export const impactMetrics: readonly ImpactMetric[] = [
     value: "5/5",
     label: "Client rating",
     description: "Mostaql",
+    href: siteConfig.links.mostaql,
     icon: StarIcon,
     tally: { shape: "star", count: 5 },
     cardClassName: "shadow-rose-shadow raised:bg-rose",

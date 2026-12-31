@@ -31,7 +31,7 @@ Name the file in kebab-case with an `-icon.tsx` suffix, such as `next-js-icon.ts
 
 ### Full-color technology marks
 
-The projects' technology strips and the skills wall show 42 full-color marks, several times each. Inline, they would weigh more than the rest of the page, so they are the one exception to component icons: files in `public/images/skills`, drawn by `TechnologyMark` next to a visible or screen-reader name. To add one, save the unchanged Figma mark as `<name>.svg` and add its name to `src/constants/technologies.ts`.
+The projects' technology strips and the skills wall show 44 full-color marks, several times each. Inline, they would weigh more than the rest of the page, so they are the one exception to component icons: files in `public/images/skills`, drawn by `TechnologyMark` next to a visible or screen-reader name. To add one, save the unchanged Figma mark as `<name>.svg` and add its name to `src/constants/technologies.ts`. jQuery and Bootstrap come from Devicon (MIT), because the design has none.
 
 ## 4. Write the component
 

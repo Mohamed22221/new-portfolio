@@ -32,8 +32,11 @@
   --color-line: #626365;
   --color-silver: #bdbec0;
 
-  /* The navigation bars in dark: butter mixed into the dark, so they stand out from the page */
-  --color-bar-dark: #4b4124;
+  /* The navigation bars in dark: half butter tone, half black. The lighter line keeps
+     them apart from the page */
+  --color-bar-dark: #262112;
+  /* The current item in light. Butter itself can't be read as text on Ivory. */
+  --color-bar-active: #b98500;
   --color-bar-dark-line: #a8955c;
 
   /* MH monogram */

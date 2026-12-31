@@ -4,10 +4,11 @@ export const aboutSummary = {
   heading: "5+ years in full-stack",
   headingEnd: "engineering.",
   /** Below the lg breakpoint, readers get one short sentence instead of the paragraphs. */
-  shortDescription: "I build fast, real-time web apps with React, Next.js, TypeScript and Node.js.",
+  shortDescription:
+    "I help businesses build, scale and improve digital products and business systems.",
   paragraphs: [
-    "I’m a Senior Full-Stack Engineer specializing in React, Next.js, TypeScript and Node.js. I design frontend architecture and build reusable components for teams across four countries.",
-    "I use server-side rendering and caching to speed up page loads, and WebSockets to keep live updates in sync.",
+    "I’m a Senior Full-Stack Engineer. I help businesses build, scale and improve digital products and business systems with React, Next.js, TypeScript and Express.js.",
+    "I develop backend services and responsive interfaces, and I’ve built 8+ applications across several industries with teams in four countries.",
   ],
   location: "Giza, Egypt",
   resume: {

@@ -11,9 +11,8 @@ import { HeroFocusText } from "@/features/home-landing/components/hero/hero-focu
  * type scales with the viewport below 430px, so the greeting stays on one line.
  */
 export function HeroIntro() {
-  const { greeting, firstName, role, description, descriptionExtra } = heroIntro;
-  const lastName = siteConfig.name.slice(firstName.length);
-  const introduction = `I’m ${firstName}`;
+  const { greeting, role, description, descriptionExtra } = heroIntro;
+  const introduction = `I’m ${siteConfig.name}`;
 
   return (
     <div className="text-center">
@@ -23,7 +22,7 @@ export function HeroIntro() {
         </span>
         <span
           aria-hidden="true"
-          className="flex items-center justify-center gap-[0.25em] text-[clamp(1.25rem,7.44vw,2rem)] tracking-[-0.05em] whitespace-nowrap sm:text-[2.75rem] tablet:gap-[0.275em] tablet:font-sans tablet:text-[clamp(2.25rem,min(6.3vw,6.6dvh),3.625rem)] tablet:font-medium lg:text-hero-greeting tablet-portrait:text-[clamp(2.75rem,6.5vw,4.5rem)]"
+          className="flex items-center justify-center gap-[0.25em] text-[clamp(1rem,5.9vw,2rem)] tracking-[-0.05em] whitespace-nowrap sm:text-[2.375rem] tablet:gap-[0.275em] tablet:font-sans tablet:text-[clamp(2.25rem,min(6.3vw,6.6dvh),3.625rem)] tablet:font-medium lg:text-hero-greeting tablet-portrait:text-[clamp(2.75rem,6.5vw,4.5rem)]"
         >
           <span className="[--enter-delay:0.3s]">
             <HeroFocusText>{greeting}</HeroFocusText>
@@ -40,10 +39,7 @@ export function HeroIntro() {
           />
           <span className="[--enter-delay:0.7s]">
             <HeroFocusText>{introduction}</HeroFocusText>
-            <span className="max-tablet:sr-only max-tablet:**:animate-none">
-              <HeroFocusText startStep={introduction.length}>{lastName}</HeroFocusText>
-            </span>
-            <HeroFocusText startStep={introduction.length + lastName.length}>.</HeroFocusText>
+            <HeroFocusText startStep={introduction.length}>.</HeroFocusText>
           </span>
         </span>
         <span
@@ -59,12 +55,20 @@ export function HeroIntro() {
       </h1>
 
       {/* On phones and tablets this is one wrapping paragraph. From lg each sentence is its own line. */}
-      <p className="mx-auto mt-6.5 max-w-95.5 text-[15px] leading-[1.533] tracking-[-0.01em] text-balance text-copy [--enter-delay:1.85s] sm:max-w-md sm:text-lg tablet:max-w-160 tablet:text-[clamp(1rem,2.3dvh,1.25rem)] lg:mt-7 lg:max-w-none lg:text-[clamp(1rem,1.53vw,1.375rem)] lg:leading-[1.545] lg:tracking-[-0.02em] lg:text-wrap tablet:landscape:max-w-208 lg:landscape:max-w-none tablet-portrait:max-w-190 tablet-portrait:text-[clamp(1.125rem,min(2.15dvh,2.8vw),1.625rem)] tablet-portrait:text-balance">
+      <p className="mx-auto mt-6.5 text-[15px] leading-[1.533] tracking-[-0.01em] text-pretty text-copy [--enter-delay:1.85s] sm:max-w-136 sm:text-lg tablet:max-w-160 tablet:text-[clamp(1rem,2.3dvh,1.25rem)] lg:mt-7 lg:max-w-none lg:text-[clamp(1rem,1.53vw,1.375rem)] lg:leading-[1.545] lg:tracking-[-0.02em] lg:text-wrap tablet:landscape:max-w-208 lg:landscape:max-w-none tablet-portrait:max-w-190 tablet-portrait:text-[clamp(1.125rem,min(2.15dvh,2.8vw),1.625rem)] tablet-portrait:text-balance">
         <span className="lg:block tablet-portrait:inline">
-          <HeroFocusText by="word">{description}</HeroFocusText>{" "}
+          <HeroFocusText by="word">{description.start}</HeroFocusText>{" "}
+          <strong className="font-bold text-foreground">
+            <HeroFocusText by="word" startStep={1}>
+              {description.years}
+            </HeroFocusText>
+          </strong>{" "}
+          <HeroFocusText by="word" startStep={3}>
+            {description.end}
+          </HeroFocusText>{" "}
         </span>
-        <span className="max-tablet:sr-only max-tablet:**:animate-none lg:block tablet-portrait:inline">
-          <HeroFocusText by="word" startStep={description.split(" ").length}>
+        <span className="lg:block tablet-portrait:inline">
+          <HeroFocusText by="word" startStep={description.end.split(" ").length + 3}>
             {descriptionExtra}
           </HeroFocusText>
         </span>

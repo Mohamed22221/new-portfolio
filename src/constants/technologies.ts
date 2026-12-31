@@ -2,6 +2,7 @@
 export const technologies = {
   "ant-design": "Ant Design",
   axios: "Axios",
+  bootstrap: "Bootstrap",
   "chart-js": "Chart.js",
   css3: "CSS3",
   eslint: "ESLint",
@@ -14,6 +15,7 @@ export const technologies = {
   html5: "HTML5",
   i18next: "i18next",
   javascript: "JavaScript",
+  jquery: "jQuery",
   jwt: "JWT",
   "material-ui": "Material UI",
   mongodb: "MongoDB",

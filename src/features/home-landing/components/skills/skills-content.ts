@@ -11,7 +11,7 @@ import type { Technology } from "@/constants/technologies";
 export const skillsIntro = {
   title: "Behind the Interface",
   description:
-    "I build frontends with React and Next.js, and APIs with Node.js and MongoDB. Databases and deployment come next.",
+    "I build frontends with React and Next.js, and APIs with Node.js, MongoDB and PostgreSQL. NestJS and deployment come next.",
   goal: "Go deeper on the backend",
 } as const;
 
@@ -26,7 +26,7 @@ export interface BackendStep {
 export const backendSteps: readonly BackendStep[] = [
   { name: "Node.js / Express", icon: NodeJsIcon, iconClassName: "text-[#339933]", isInUse: true },
   { name: "MongoDB", icon: MongodbIcon, iconClassName: "text-[#159652]", isInUse: true },
-  { name: "PostgreSQL", icon: PostgresqlIcon, iconClassName: "text-[#346790]", isInUse: false },
+  { name: "PostgreSQL", icon: PostgresqlIcon, iconClassName: "text-[#346790]", isInUse: true },
   { name: "NestJS", icon: NestjsIcon, iconClassName: "text-[#e0234e]", isInUse: false },
   { name: "DevOps", icon: DevopsIcon, iconClassName: "text-[#654ac2]", isInUse: false },
 ];

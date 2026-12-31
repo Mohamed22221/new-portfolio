@@ -1,3 +1,4 @@
+import { ArrowUpRightIcon } from "@/constants/icons/global";
 import type { ImpactMetric } from "@/features/home-landing/components/impact/impact-content";
 import { ImpactTally } from "@/features/home-landing/components/impact/impact-tally";
 import { ImpactValue } from "@/features/home-landing/components/impact/impact-value";
@@ -12,6 +13,7 @@ export function ImpactMetricCard({
   value,
   label,
   description,
+  href,
   icon: Icon,
   tally,
   cardClassName,
@@ -52,7 +54,21 @@ export function ImpactMetricCard({
         </span>
       </dd>
       <dd className="order-3 mt-1.5 text-[clamp(0.6875rem,3.1vw,0.8125rem)] text-copy group-raised/metric:text-body-ink sm:text-sm lg:mt-2 lg:text-[clamp(0.875rem,1.12vw,1rem)]">
-        {description}
+        {href ? (
+          // Its `after` layer covers the card, so all of it is the link.
+          <a
+            href={href}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1 underline underline-offset-3 outline-none after:absolute after:-inset-0.5 focus-visible:after:outline-2 focus-visible:after:outline-offset-3 focus-visible:after:outline-butter lg:after:-inset-0.75"
+          >
+            {description}
+            <span className="sr-only"> profile (opens in a new tab)</span>
+            <ArrowUpRightIcon className="size-[1.1em]" />
+          </a>
+        ) : (
+          description
+        )}
         <ImpactTally tally={tally} accentClassName={accentClassName} />
       </dd>
     </div>

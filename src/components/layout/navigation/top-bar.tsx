@@ -34,13 +34,13 @@ export function TopBar({ items }: { items: readonly NavItem[] }) {
                 <li key={href}>
                   <SectionLink
                     href={href}
-                    className="group flex h-12 w-18.5 items-center justify-center rounded-md pt-0.5 text-[17px] font-semibold tracking-[-0.01em] outline-none focus-visible:outline-2 focus-visible:outline-ring xl:w-22"
+                    className="group flex h-12 w-18.5 items-center justify-center rounded-md pt-0.5 text-[17px] font-semibold tracking-[-0.01em] outline-none focus-visible:outline-2 focus-visible:outline-ring has-data-active:text-bar-active xl:w-22 dark:has-data-active:text-butter"
                   >
                     <span className="relative">
                       {label}
                       <span
                         aria-hidden="true"
-                        className="absolute top-[calc(100%-1px)] left-1/2 h-1.25 w-[79%] -translate-x-1/2 scale-x-0 rounded-[3px] bg-butter opacity-0 shadow-marker transition-[scale,opacity] duration-200 group-has-data-active:scale-x-100 group-has-data-active:opacity-100 motion-reduce:transition-none"
+                        className="absolute top-[calc(100%-1px)] left-1/2 h-1.25 w-[79%] -translate-x-1/2 scale-x-0 rounded-[3px] bg-bar-active opacity-0 transition-[scale,opacity] duration-200 group-has-data-active:scale-x-100 group-has-data-active:opacity-100 motion-reduce:transition-none dark:bg-butter"
                       />
                     </span>
                     <Suspense fallback={null}>

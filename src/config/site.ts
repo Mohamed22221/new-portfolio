@@ -3,13 +3,14 @@ export const siteConfig = {
   role: "Senior Full-Stack Engineer",
   /** Shown in search results and under a shared link. */
   description:
-    "Senior Full-Stack Engineer with 5+ years of experience building fast, real-time web apps with React, Next.js, TypeScript and Node.js. Open to full-time, remote and freelance work.",
+    "Senior Full-Stack Engineer with 5+ years of experience. I help businesses build, scale and improve digital products with React, Next.js, TypeScript and Express.js.",
   /** The top bar's colors, for the bars of the browser and the phone: ivory and `bar-dark`. */
-  themeColors: { light: "#fffcf4", dark: "#4b4124" },
+  themeColors: { light: "#fffcf4", dark: "#262112" },
   links: {
     github: "https://github.com/Mohamed22221",
     linkedin: "https://www.linkedin.com/in/mohamed-al-asfar-94b992219/",
     email: "mailto:hamdymohame7@gmail.com",
+    mostaql: "https://mostaql.com/u/MohamedHamdy200",
     phone: "tel:+201094296267",
   },
 } as const;

@@ -66,7 +66,10 @@ export function ProjectsBrowser({ title }: { title: ReactNode }) {
               {projects.map((project, index) => (
                 <li
                   key={project.id}
-                  className="[--enter-delay:calc(var(--reveal-step)*70ms)] nth-1:[--reveal-step:0] nth-2:[--reveal-step:1] nth-3:[--reveal-step:2] nth-4:[--reveal-step:3] motion-safe:animate-pop"
+                  className={cn(
+                    "[--enter-delay:calc(var(--reveal-step)*70ms)] motion-safe:animate-pop",
+                    `reveal-step-${index}`,
+                  )}
                 >
                   <ProjectCard project={project} number={formatNumber(index)} />
                 </li>

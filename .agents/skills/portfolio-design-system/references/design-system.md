@@ -67,12 +67,12 @@ Place the theme control after mail in the upper glass navigation. Keep bottom na
 These decisions replace the Figma hero where they differ. Figma still shows the earlier version.
 
 - The role is Senior Full-Stack Engineer. Its middle word rolls between Full-Stack and Frontend in #FFD400, with an ink outline in Light for contrast.
-- The description names React, Next.js, TypeScript, Node.js and Mongoose.
+- The description starts with 5+ years in bold and names React, Next.js, TypeScript and Express.js. The applications and countries follow on every screen. On phones the hero fills the container, with the full name on one line.
 - The Web Development sticker rolls through Web Development, Frontend, Full-Stack and Real-time Apps. The Coding sticker is now a skills sticker with React, Next.js, TypeScript, JavaScript, Node.js and Express. Both keep their original size.
 - On page load the greeting, name, role and description start blurred and sharpen in order: the heading letter by letter, the description word by word. The portrait pops in after the greeting. It plays once.
 - Card icons move only on hover. The skills band slows to a stop on hover instead of stopping at once.
 - The skills band pauses on hover, moves by drag, swipe, trackpad or arrow keys, and stops or restarts on click, tap or Space. It has no pause button.
-- The top bar and the mobile dock are solid Ivory with an ink outline and a 3 px offset shadow, instead of gray glass, so they look the same over light and dark sections. In dark they are a deep Butter, `bar-dark`, with a lighter `bar-dark-line` outline, so they stand out from the page. The dock shows a label under each icon, 61 px high in all, and a small Butter tab hangs from its top edge over the current item.
+- The top bar and the mobile dock are solid Ivory with an ink outline and a 3 px offset shadow, instead of gray glass, so they look the same over light and dark sections. In dark they are half Butter tone and half black, `bar-dark`, with a lighter `bar-dark-line` outline, so they stand out from the page. The dock shows a label under each icon, 61 px high in all, and a small tab hangs from its top edge over the current item. In both bars the current item's label, icon and marker share one yellow: `bar-active` in light, because Butter can't be read on Ivory, and Butter in dark.
 - The top bar floats 16 px from the top on wide screens. Below 1024 px it is attached to the top edge of the screen and rounded only at the bottom, and the dock is attached to the bottom edge and rounded only at the top, both by 20 px.
 - The hero is as tall as its content on every screen. It never fills the viewport, and the skills band closes it.
 - The theme toggle plays one short, muted note, like a fingertip on wood. No quick clicks, ringing bells or gliding tones.
@@ -94,6 +94,7 @@ These decisions replace the Figma sections where they differ. Figma still shows 
 - The five employer illustrations are AVIF files at three times their 416 × 136 size, one set for both themes.
 - Below 1280 px the employer tabs sit on their own row, inside the container. Phones keep the small Figma tabs. When the screen is too narrow for all five, the tabs keep their width and the row scrolls by swiping or dragging. The selected tab moves to the middle.
 - Below 1024 px and on portrait tablets, the card sits under the summary.
+- The Client rating card opens the Mostaql profile in a new tab.
 - Impact cards count their number out in small marks: five bars, the country codes SA, DE, TR and KW, eight tiles and five stars. The numbers roll up from 0 once, when the section first scrolls into view.
 - In the dark theme the impact cards use the same dark surface and border as the About cards, with the pastel shadows, tiles and marks unchanged.
 - Under a mouse, or for a moment after a tap, an impact card lifts, its shadow grows, it fills with its own pastel and its icon moves. Reduced motion keeps only the color.
@@ -106,7 +107,8 @@ These decisions replace the Figma sections where they differ. Figma still shows 
 - Each project's technologies move in a strip that works like the hero's skills band: it stops on hover, moves by drag, swipe, trackpad or arrow keys, and never turns the slide. Every moving band uses `MarqueeViewport`.
 - The skills wall has six columns that move without end: the first up, the second down, the third up, and so on. From 1280 px wide it is as wide and as tall as the whole left side, from the title to See projects. Hovering stops it and shows the name of a skill.
 - Skills is at most about 90% as tall as a laptop screen (85% at 1366 × 768, 74% at 1440 × 900), from its content alone.
-- The backend card says Node.js / Express and MongoDB are in use, and PostgreSQL, NestJS and DevOps are next. Its goal is Go deeper on the backend, because the hero already says Full-Stack Engineer.
+- The backend card says Node.js / Express, MongoDB and PostgreSQL are in use, and NestJS and DevOps are next. Its goal is Go deeper on the backend, because the hero already says Full-Stack Engineer.
+- Project copy says what I built and with which technology, not what the product does.
 - The envelope and the footer say full-stack instead of frontend.
 - The letter slides out of the envelope once, when Contact first scrolls into view, and rises a little on hover.
 - The contact form sends through the mailbox in `.env.example`. If it can't send, it keeps the message and offers the visitor's own email app.
